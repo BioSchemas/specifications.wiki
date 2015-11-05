@@ -8,8 +8,8 @@ The Bioschemas Events Group develops and maintain the schema, vocabulary and gui
 
 ## Scope
 The Events Group: 
-* decides on the design of the schema, the terms that will form the vocabulary and the specification
-* approves the addition of contributions to this group
+* decides on the design of the schema, the vocabulary terms and the specifications
+* approves additions of contributions to this group
 * makes recommendations to other BioSchemas groups
 
 
