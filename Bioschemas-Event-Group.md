@@ -18,6 +18,7 @@ The Events Group:
 
 ## Members:
 * ...
+@BioSchemas/event
 
 ## Meetings and Logistics
 * On-going communication between all participants will be achieved via mailing list events@bioschemas.org
