@@ -1,4 +1,3 @@
-## Description
 The Bioschemas Event Group develops and maintains a community specification for describing life science events
 
 ## Purpose
