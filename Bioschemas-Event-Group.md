@@ -1,5 +1,5 @@
 ## Description
-The Bioschemas Events Group develops and maintain the schema, vocabulary and guidelines for describing life science events. 
+The Bioschemas Event Group develops and maintain the schema, vocabulary and guidelines for describing life science events. 
 
 ## Expected outcomes:
 * A common schema for a life science event description and dissemination. An extension of the event schema, described at: [https://schema.org/Event](https://schema.org/Event) 
@@ -14,11 +14,14 @@ The Events Group:
 
 
 ## Chair: 
-Martin Cook, ELIXIR Web Developer 
+* Martin Cook (@martin-nc), ELIXIR Web Developer 
+
+## Members:
+* ...
 
 ## Meetings and Logistics
 * On-going communication between all participants will be achieved via mailing list events@bioschemas.org
+* Issues and tasks related to this group are available in the issues section tagged with “[type: training materials](https://github.com/BioSchemas/bioschemas/labels/type%3A%20training%20material)”
 * Regular online meetings to discuss on-going issues as part of the BioSchemas groups
 
-Mailing List and Issue Discussion
-To comment on the work of the group or to ask to become member, send email to events@bioschemas.org
+To become member or comment on the work of the group please send an email to events@bioschemas.org
