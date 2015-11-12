@@ -1,16 +1,13 @@
 ## Description
-The Bioschemas Event Group develops and maintain the schema, vocabulary and guidelines for describing life science events. 
+The Bioschemas Event Group develops and maintains a community specification for describing life science events. 
 
-## Expected outcomes:
-* A common schema for a life science event description and dissemination. An extension of the event schema, described at: [https://schema.org/Event](https://schema.org/Event) 
-* Any additional vocabulary needed to describe life science events
-* Guidelines and documentation for using the life science event schema 
+## Purpose:
+* To develop a common schema to facilitate description and dissemination of life science events as an extension of [schema.org](http://schema.org)
+* Create an specification including the schema metadata, minimum information guidelines, recommended vocabularies as well as documentation and examples about how to use the schema
+* Engage the community interested to describe life science events to participate and provide feedback
 
 ## Scope
-The Events Group: 
-* decides on the design of the schema, the vocabulary terms and the specifications
-* approves additions of contributions to this group
-* makes recommendations to other BioSchemas groups
+* Life science events
 
 
 ## Chair: 
