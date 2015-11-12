@@ -14,11 +14,15 @@ The Events Group:
 
 
 ## Chair: 
-* Martin Cook (@martin-nc), ELIXIR Web Developer 
+* [Martin Cook](https://github.com/martin-nc)
 
 ## Members:
-* ...
-@BioSchemas/event
+* [Andy Jenkinson](https://github.com/andyjenkinson)
+* [Aleksandra Nenadic](https://github.com/anenadic)
+* [CarlosHorro](https://github.com/CarlosHorro)
+* [Martin Cook](https://github.com/martin-nc)
+* [Niall Beard](https://github.com/njall)
+* [Rafael C Jimenez](https://github.com/rajido)
 
 ## Meetings and Logistics
 * On-going communication between all participants will be achieved via mailing list events@bioschemas.org
