@@ -6,7 +6,7 @@ The Bioschemas Event Group develops and maintains a community specification for 
 * Engage the community interested to describe life science events to participate and shape the specification
 
 ## Membership
-This group is open to any organisation or individual willing to contribute to the goals of this group. To become member send an email to events@bioschemas.org
+This group is open to any organisation or individual willing to contribute to the goals of this group. To become member send an email to event@bioschemas.org
 
 ### Chair: 
 * [Martin Cook](https://github.com/martin-nc)
@@ -20,6 +20,6 @@ This group is open to any organisation or individual willing to contribute to th
 * [Rafael C Jimenez](https://github.com/rajido)
 
 ## Communication
-* Use the events@bioschemas.org mailing list for internal and external communication
+* Use the event@bioschemas.org mailing list for internal and external communication
 * Tasks and issues related to this group are available in the issues section tagged with “[type: event](https://github.com/BioSchemas/bioschemas/labels/type%3A%20event)”
 * This group have regular calls as well as face to face meetings with the rest of the BioSchemas groups which can be followed in the minutes page
