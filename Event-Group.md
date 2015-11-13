@@ -18,8 +18,9 @@ This group is open to any organisation or individual willing to contribute to th
 * [Martin Cook](https://github.com/martin-nc)
 * [Niall Beard](https://github.com/njall)
 * [Rafael C Jimenez](https://github.com/rajido)
+* [Manuel Corpas](https://github.com/manuelcorpas)
 
 ## Communication
 * Use the event@bioschemas.org mailing list for internal and external communication
 * Tasks and issues related to this group are available in the issues section tagged with “[type: event](https://github.com/BioSchemas/bioschemas/labels/type%3A%20event)”
-* This group have regular calls as well as face to face meetings with the rest of the BioSchemas groups which can be followed in the minutes page
+* This group have regular calls as well as face to face meetings with the rest of the BioSchemas groups which can be followed in the [meetings and minutes page](https://github.com/BioSchemas/bioschemas/wiki/Meetings-and-minutes)
