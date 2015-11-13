@@ -21,5 +21,5 @@ This group is open to any organisation or individual willing to contribute to th
 
 ## Communication
 * Use the events@bioschemas.org mailing list for internal and external communication
-* Tasks and issues related to this group are available in the issues section tagged with “[type: training materials](https://github.com/BioSchemas/bioschemas/labels/type%3A%20training%20material)”
+* Tasks and issues related to this group are available in the issues section tagged with “[type: event](https://github.com/BioSchemas/bioschemas/labels/type%3A%20event)”
 * This group have regular calls as well as face to face meetings with the rest of the BioSchemas groups which can be followed in the minutes page
