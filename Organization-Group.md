@@ -10,7 +10,7 @@ This group is open to any organization or individual willing to contribute to th
 
 ### Chairs: 
 * [Rafael C Jimenez](https://github.com/rajido)
-* [Richard Holland](https://www.linkedin.com/in/dicknetherlands)
+* [Richard Holland](https://www.linkedin.com/in/reproductive body partnetherlands)
 
 ### Members:
 * [Gabriella Rustici](https://github.com/gr231)
