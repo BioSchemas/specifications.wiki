@@ -1,5 +1,7 @@
 Meeting | Date | Presentations
 --- | --- | ---
+BioSchemas TC | [2016/01/22](https://docs.google.com/document/d/1N5vnzoITKn3sSnu32hWSIKLpkHiVCCVACmY84nifObQ/edit?usp=sharing) | 
+Course schema.org & BioSchemas TC | [2015/12/17](https://docs.google.com/document/d/1Ufr7NNEfrESNnAoZQNEQINLq0Y5mFDJ1Wtxq7JRpnRU/edit?usp=sharing) | 
 BioSchemas TC | [2015/11/27](https://docs.google.com/document/d/18RMhyJVWkaHIPBF5gAEKiYqY37C-TVC4ZZj7jkECzTQ/edit?usp=sharing) | 
 Talk at the GOBLET AGM | [2015/11/19](http://mygoblet.org/about-us/goblet-events/goblet-agm-2015-cape-town) |
 BMB satellite workshop | [2015/11/19](https://www.elixir-europe.org/events/bioschemas-community-workshop) | [Introduction to the meeting and bioschemas] (https://drive.google.com/file/d/0Bw_p-HKWUjHodnM1RTJsQWNfWVU/view?usp=sharing)
