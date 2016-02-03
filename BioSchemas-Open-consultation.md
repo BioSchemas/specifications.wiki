@@ -1,4 +1,3 @@
-#BioSchemas open consultation
 The Bioschemas community invites all interested parties to take part in the open consultation on the proposed specifications for events, life science organisations and persons. The goal of the consultations is to collect feedback and discuss the specification within the broad life science community and reach an consensus about how to specify and describe life science events, life science organisations and persons.
 
 You can submit your comments directly in the Google documents (below), or you can use the BioSchemas GitHub repository to discuss a specific issue.
