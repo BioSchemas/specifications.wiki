@@ -13,13 +13,11 @@ This group is open to any organization or individual willing to contribute to th
 
 ### Members:
 * [Aleksandra Nenadic](https://github.com/anenadic)
-* [Gabry Rustici](https://github.com/orgs/BioSchemas/people/gr231)
+* [Gabry Rustici](https://github.com/gr231)
 * [Carlos Horro](https://github.com/CarlosHorro)
 * [Martin Cook](https://github.com/martin-nc)
 * [Niall Beard](https://github.com/njall)
 * [Rafael C Jimenez](https://github.com/rajido)
-
-https://github.com/orgs/BioSchemas/people/gr231
 
 ## Communication
 * Use the training-material@bioschemas.org mailing list for internal and external communication. You can apply to join this mailing list or see previous messages in this [page](https://groups.google.com/a/bioschemas.org/forum/#!forum/events)
