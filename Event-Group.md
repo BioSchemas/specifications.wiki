@@ -6,7 +6,7 @@ The Bioschemas Event Group develops and maintains a community specification for 
 * To engage the people that are interested in describing life science events to participate and shape the specification.
 
 ## Specification
-See the [current Event specification](https://docs.google.com/document/d/12O8gsOuH2qHKpis6vTHxXExraNH5XZEnoilwNgWWgaQ/edit#).
+See the [current Life Science Event Specification](https://docs.google.com/document/d/12O8gsOuH2qHKpis6vTHxXExraNH5XZEnoilwNgWWgaQ/edit#).
 
 ## Membership
 This group is open to any organization or individual willing to contribute to the goals of this group. To become member send an email to [event@bioschemas.org](mailto:event@bioschemas.org).
