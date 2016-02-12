@@ -24,6 +24,6 @@ This group is open to any organization or individual willing to contribute to th
 * [Manuel Corpas](https://github.com/manuelcorpas)
 
 ## Communication
-* Use the events@bioschemas.org mailing list for internal and external communication. You can apply to join this mailing list or see previous messages on [this page](https://groups.google.com/a/bioschemas.org/forum/#!forum/events)
-* Tasks and issues related to this group are available in the issues section tagged with “[type: event](https://github.com/BioSchemas/bioschemas/labels/type%3A%20event)”
-* This group has regular calls as well as face to face meetings with the rest of the BioSchemas groups. These can be followed on the [meetings and minutes page](https://github.com/BioSchemas/bioschemas/wiki/Meetings-and-minutes)
+* Use the events@bioschemas.org mailing list for internal and external communication. You can apply to join this mailing list or see previous messages on [this page](https://groups.google.com/a/bioschemas.org/forum/#!forum/events).
+* Tasks and issues related to this group are available in the issues section tagged with “[type: event](https://github.com/BioSchemas/bioschemas/labels/type%3A%20event)”.
+* This group has regular calls as well as face to face meetings with the rest of the BioSchemas groups. These can be followed on the [meetings and minutes page](https://github.com/BioSchemas/bioschemas/wiki/Meetings-and-minutes).
