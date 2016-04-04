@@ -1,4 +1,4 @@
-The Bioschemas Event Group develops and maintains a community specification for describing life science events
+The Bioschemas Event Group develops and maintains a community specification for describing life science events.
 
 ## Purpose
 * To develop a common schema to facilitate description and dissemination of life science training materials, using [schema.org](http://schema.org)
