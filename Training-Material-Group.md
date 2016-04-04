@@ -1,12 +1,15 @@
-The Bioschemas Event Group develops and maintains a community specification for describing life science events.
+The Bioschemas Training Material Group develops and maintains a community specification for describing life science events.
 
 ## Purpose
 * To develop a common schema to facilitate description and dissemination of life science training materials, using [schema.org](http://schema.org)
 * Create a specification including a metadata schema, minimum information guidelines, recommended vocabularies as well as documentation and examples about how to use the schema
 * Engage the community interested to describe life science training materials to participate and shape the specification
 
+## Spec
+[Training Material Draft Specification](https://docs.google.com/document/d/1HG2fEjCoDUE4tn1XZ_ZIeWLEFXnI3YtS_FRIIFIbv-s/edit)
+
 ## Membership
-This group is open to any organization or individual willing to contribute to the goals of this group. To become member send an email to training-material@bioschemas.org
+This group is open to any organization or individual willing to contribute to the goals of this group. To become member send an email to training-material@bioschemas.org.
 
 ### Chair: 
 * [Aleksandra Nenadic](https://github.com/anenadic)
