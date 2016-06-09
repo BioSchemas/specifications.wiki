@@ -1,5 +1,12 @@
 Meeting | Date | Presentations
 --- | --- | ---
+Bioschemas TC | TBD |
+FORCE2016 searchathon | [2016/04/17](https://docs.google.com/document/d/1vcFfrvbRcgw9La3X1My3EE-Lm4kyAqzuxCSRp3xLdvo/edit?usp=sharing) | [Schema.org structured data for life sciences](https://drive.google.com/open?id=0Bw_p-HKWUjHoUWdwUHE2VGxPNjQ)
+Bioschemas TC | [2016/03/18](https://docs.google.com/document/d/1YZ7xoRJGlqcA3_weMUXK5UOh3Etgfc5g2OrUQZtqvws/edit#heading=h.ehmf1lf2qva4) | 
+Bioschemas Webinar | [2016/03/16](https://drive.google.com/open?id=1vl7m6GB3wJmd72SzV_BmEx6919XkBv2sXAxf8a3fThg)
+ELIXIR all hands metadata searching satellite | [2016/03/10](https://docs.google.com/document/d/11A9o3tv8ES43LenQ-Tvssu1YwEnLHdxRWixn9I-0S3E/edit?usp=sharing) | [Bioschemas](https://drive.google.com/file/d/0Bw_p-HKWUjHoSlpYM2tzTmNBNTQ/view?usp=sharing), [TeSS training portal](https://drive.google.com/file/d/0Bw_p-HKWUjHoYTRvVWN0T0pMTEk/view?usp=sharing)
+Bioschemas TC | [2016/02/26](https://docs.google.com/document/d/1l3uU_FRRVkrzWmxXmDvYauw9OmXHivG3qs8wysgihB4/edit) |
+Bioschemas TC | [2016/02/12](https://docs.google.com/document/d/1huaVhlhkL7gi12bw1UxgWwsifZKbUmoHs29C7JSlF_Y/edit)
 BioSchemas TC | 2016/02/12 | 
 BioSchemas TC | [2016/02/05](https://docs.google.com/document/d/1bg16slp614KRaHmv9BcRj8lZkzaGxWM6590WZdXnXP0/edit?usp=sharing) | 
 BioSchemas TC | [2016/01/29](https://docs.google.com/document/d/1h-pR-W-O1YKBOt9wjtqteXrHmcB_c1fIdvS1tz7xlWg/edit?usp=sharing) | 
