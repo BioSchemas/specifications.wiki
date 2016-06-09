@@ -1,4 +1,4 @@
-We agreed we are ready to write a publication about Bioschemas. We also decided we should provide an update of the last 3 workshops related to schema.org in the form of a publication. The two papers are quite different but ideally they should be published at the same time and reference each other. Ideally we would like to have ready both papers in a month time before the summer holidays.
+We agreed we are ready to write a publication about Bioschemas. We also decided we should provide an update of the last 3 workshops related to schema.org in the form of a publication. The two papers are quite different but ideally they should be published at the same time and reference each other. We would like to have ready both papers in a month time before the summer holidays.
 
 We will use this document to keep track of the writing progress
 
