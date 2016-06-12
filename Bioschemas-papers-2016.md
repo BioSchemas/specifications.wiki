@@ -10,7 +10,7 @@ From | To | Status | Action/Task | [R/A](https://en.wikipedia.org/wiki/Responsib
 2016-06-15 | 2016-06-17 | | Discuss and agree on the goals and objectives for both papers | @Editors | |
 2016-06-15 | 2016-06-17 | | Propose journals | @Editors | |
 2016-06-15 | 2016-06-17 | | Propose preliminary title | @Editors | |
-2016-06-20 | 2016-06-20 | | Agree paper structure/sections based on agreed objectives and suggest writers per section | @Rafa | |
+2016-06-20 | 2016-06-20 | | Propose paper structure/sections based on agreed objectives and suggest writers per section | @Rafa | |
 2016-06-21 | 2016-06-21 | | Discuss and agree paper structure/sections | @Editors | |
 2016-06-22 | 2016-06-24 | | Deliver a first draft | @Editors | |
 2016-06-22 | 2016-06-22 | | Propose a list of authors | @Rafa | |
