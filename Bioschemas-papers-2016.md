@@ -5,8 +5,8 @@ We will use this document to keep track of the writing progress
 # Timeline
 From | To | Status | Action/Task | [R/A](https://en.wikipedia.org/wiki/Responsibility_assignment_matrix) | [C](https://en.wikipedia.org/wiki/Responsibility_assignment_matrix) | [I](https://en.wikipedia.org/wiki/Responsibility_assignment_matrix)
 --- | --- | --- | --- | --- | --- | ---
-2016-06-09 | 2016-06-09 | Done | [Propose initial set of goals and objectives for discussion (for both papers)](https://docs.google.com/document/d/1cdXGAf6iySUsShIO88zET0_ofAp5ElvbKs1OFt60g4Y/edit?usp=sharing) | @Rafa |  | @Bioschemas, @ELIXIR interoperability platform
-2016-06-10 | 2016-06-10 | | Propose small group of first editors (one group per paper) | @Bioschemas, @ELIXIR interoperability platform | | 
+2016-06-09 | 2016-06-09 | Done | [Propose initial set of goals and objectives for discussion (for both papers)](https://docs.google.com/document/d/1cdXGAf6iySUsShIO88zET0_ofAp5ElvbKs1OFt60g4Y/edit?usp=sharing) | @Rafa |  | @Bioschemas, @ELIXIR interoperability platform, @BD2K partners
+2016-06-10 | 2016-06-10 | | Propose small group of first editors (one group per paper) | @Bioschemas, @ELIXIR interoperability platform, @BD2K partners | | 
 2016-06-10 | 2016-06-14 | | Discuss and agree on the goals and objectives for both papers | @Editors | |
 2016-06-10 | 2016-06-14 | | Propose journals | @Editors | |
 2016-06-10 | 2016-06-14 | | Propose preliminary title | @Editors | |
