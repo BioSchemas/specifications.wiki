@@ -6,17 +6,19 @@ We will use this document to keep track of the writing progress
 From | To | Status | Action/Task | [R/A](https://en.wikipedia.org/wiki/Responsibility_assignment_matrix) | [C](https://en.wikipedia.org/wiki/Responsibility_assignment_matrix) | [I](https://en.wikipedia.org/wiki/Responsibility_assignment_matrix)
 --- | --- | --- | --- | --- | --- | ---
 2016-06-09 | 2016-06-09 | Done | [Propose initial set of goals and objectives for discussion (for both papers)](https://docs.google.com/document/d/1cdXGAf6iySUsShIO88zET0_ofAp5ElvbKs1OFt60g4Y/edit?usp=sharing) | @Rafa |  | @Bioschemas, @ELIXIR interoperability platform, @BD2K partners
-2016-06-10 | 2016-06-10 | | Propose small group of first editors (one group per paper) | @Bioschemas, @ELIXIR interoperability platform, @BD2K partners | | 
-2016-06-10 | 2016-06-14 | | Discuss and agree on the goals and objectives for both papers | @Editors | |
-2016-06-10 | 2016-06-14 | | Propose journals | @Editors | |
-2016-06-10 | 2016-06-14 | | Propose preliminary title | @Editors | |
-2016-06-14 | 2016-06-15 | | Propose paper structure/sections based on agreed objectives and suggestions of writers per section | @Rafa | |
-2016-06-16 | 2016-06-24 | | Deliver a first draft | @Editors | |
+2016-06-13 | 2016-06-14 | | Propose small group of first editors (one group per paper) | @Bioschemas, @ELIXIR interoperability platform, @BD2K partners | | 
+2016-06-15 | 2016-06-17 | | Discuss and agree on the goals and objectives for both papers | @Editors | |
+2016-06-15 | 2016-06-17 | | Propose journals | @Editors | |
+2016-06-15 | 2016-06-17 | | Propose preliminary title | @Editors | |
+2016-06-20 | 2016-06-20 | | Agree paper structure/sections based on agreed objectives and suggest writers per section | @Rafa | |
+2016-06-21 | 2016-06-21 | | Discuss and agree paper structure/sections | @Editors | |
+2016-06-22 | 2016-06-24 | | Deliver a first draft | @Editors | |
 2016-06-22 | 2016-06-22 | | Propose a list of authors | @Rafa | |
-2016-06-22 | 2016-06-24 | | Discuss and agree the list of authors | @Editors | |
-2016-06-24 | 2016-06-24 | | Share draft with authors | @Rafa | | @Authors
-2016-06-24 | 2016-07-01 | | Review and comment draft | @Authors |
-2016-07-01 | 2016-07-08 | | Review authors contributions and produce a final version | @Editors | |
+2016-06-22 | 2016-06-30 | | Discuss and agree the list of authors | @Editors | |
+2016-07-01 | 2016-07-01 | | Share draft with authors | @Rafa | | @Authors
+2016-07-01 | 2016-07-08 | | Review and comment draft | @Authors |
+2016-07-08 | 2016-07-13 | | Review authors contributions and produce a final version | @Editors | |
+2016-07-13 | 2016-07-15 | | Prepare for submission | @Editors | |
 
 
 
