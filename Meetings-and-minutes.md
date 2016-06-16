@@ -1,6 +1,6 @@
 Meeting | Date | Presentations
 --- | --- | ---
-Bioschemas TC | TBD |
+Bioschemas TC | [July - Day TBC](https://docs.google.com/document/d/1UdQNHXqS3b29fCoTJYh02Xje44UaUukKB52Ok4I6JC4/edit?usp=sharing) | 
 FORCE2016 searchathon | [2016/04/17](https://docs.google.com/document/d/1vcFfrvbRcgw9La3X1My3EE-Lm4kyAqzuxCSRp3xLdvo/edit?usp=sharing) | [Schema.org structured data for life sciences](https://drive.google.com/open?id=0Bw_p-HKWUjHoUWdwUHE2VGxPNjQ)
 Bioschemas TC | [2016/03/18](https://docs.google.com/document/d/1YZ7xoRJGlqcA3_weMUXK5UOh3Etgfc5g2OrUQZtqvws/edit#heading=h.ehmf1lf2qva4) | 
 Bioschemas Webinar | [2016/03/16](https://drive.google.com/open?id=1vl7m6GB3wJmd72SzV_BmEx6919XkBv2sXAxf8a3fThg)
