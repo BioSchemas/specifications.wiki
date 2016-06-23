@@ -34,8 +34,9 @@ From | To | Status | Action/Task | Responsible | Informed
 2016-06-23 | 2016-06-30 | | Deliver a first draft | @Editor |
 2016-06-23 | 2016-06-23 | | Propose a list of authors | @Rafa |
 2016-06-23 | 2016-06-30 | | Discuss and agree the list of authors | @Editors |
-2016-07-01 | 2016-07-01 | | Share draft with reviewers | @Rafa | @Reviewers
-2016-07-01 | 2016-07-08 | | Review and comment draft | @Reviewers |
+2016-07-01 | 2016-07-04 | | Make sure the story flows among all the contributed sections | @Editors | 
+2016-07-05 | 2016-07-05 | | Share draft with reviewers | @Rafa | @Reviewers
+2016-07-05 | 2016-07-08 | | Review and comment draft | @Reviewers |
 2016-07-08 | 2016-07-13 | | Address reviewers contributions and produce a final version | @Editors |
 2016-07-13 | 2016-07-13 | | Contact authors and share with them manuscript to get final comments | @Rafa |
 2016-07-13 | 2016-07-15 | | Provide comments and feedback | @Authors |
