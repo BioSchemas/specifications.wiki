@@ -22,25 +22,25 @@ So far we have clarified the scope, the objectives and the structured and the pe
 * The longer talk is here….from a long keynote Carole gave to NSF meeting [https://www.dropbox.com/s/xme2m8gdb6ehsfh/GOBLE-NSFSoftware-Data-Citation-2016.pptx?dl=0](https://www.dropbox.com/s/xme2m8gdb6ehsfh/GOBLE-NSFSoftware-Data-Citation-2016.pptx?dl=0) 
 
 # Timeline
-From | To | Status | Action/Task | [R/A](https://en.wikipedia.org/wiki/Responsibility_assignment_matrix) | [C](https://en.wikipedia.org/wiki/Responsibility_assignment_matrix) | [I](https://en.wikipedia.org/wiki/Responsibility_assignment_matrix)
---- | --- | --- | --- | --- | --- | ---
-2016-06-09 | 2016-06-09 | Done | Propose initial set of goals and objectives for discussion (for both papers) | @Rafa |  | @Bioschemas, @ELIXIR interoperability platform, @BD2K partners
-2016-06-13 | 2016-06-14 | Done | Propose small group of first editors (one group per paper) | @Bioschemas, @ELIXIR interoperability platform, @BD2K partners | | 
-2016-06-15 | 2016-06-17 | Done | Discuss and agree on the goals and objectives for both papers | @Editors | |
-2016-06-15 | 2016-06-17 | - | Propose journals | @Editors | |
-2016-06-15 | 2016-06-17 | - | Propose preliminary title | @Editors | |
-2016-06-20 | 2016-06-20 | Done | Propose paper structure/sections based on agreed objectives and suggest writers per section | @Rafa | |
-2016-06-21 | 2016-06-23 | Done | Discuss and agree paper structure/sections | @Editors | |
-2016-06-23 | 2016-06-30 | | Deliver a first draft | @Editors | |
-2016-06-23 | 2016-06-23 | | Propose a list of authors | @Rafa | |
-2016-06-23 | 2016-06-30 | | Discuss and agree the list of authors | @Editors | |
-2016-07-01 | 2016-07-01 | | Share draft with reviewers | @Rafa | | @Reviewers
+From | To | Status | Action/Task | Responsible | Informed
+--- | --- | --- | --- | --- | ---
+2016-06-09 | 2016-06-09 | Done | Propose initial set of goals and objectives for discussion (for both papers) | @Rafa | @Bioschemas, @ELIXIR interoperability platform, @BD2K partners
+2016-06-13 | 2016-06-14 | Done | Propose small group of first editors (one group per paper) | @Bioschemas, @ELIXIR interoperability platform, @BD2K partners | 
+2016-06-15 | 2016-06-17 | Done | Discuss and agree on the goals and objectives for both papers | @Editors |
+2016-06-15 | 2016-06-17 | - | Propose journals | @Editors |
+2016-06-15 | 2016-06-17 | - | Propose preliminary title | @Editors |
+2016-06-20 | 2016-06-20 | Done | Propose paper structure/sections based on agreed objectives and suggest writers per section | @Rafa |
+2016-06-21 | 2016-06-23 | Done | Discuss and agree paper structure/sections | @Editors |
+2016-06-23 | 2016-06-30 | | Deliver a first draft | @Editor |
+2016-06-23 | 2016-06-23 | | Propose a list of authors | @Rafa |
+2016-06-23 | 2016-06-30 | | Discuss and agree the list of authors | @Editors |
+2016-07-01 | 2016-07-01 | | Share draft with reviewers | @Rafa | @Reviewers
 2016-07-01 | 2016-07-08 | | Review and comment draft | @Reviewers |
-2016-07-08 | 2016-07-13 | | Address reviewers contributions and produce a final version | @Editors | |
-2016-07-13 | 2016-07-13 | | Contact authors and share with them manuscript to get final comments | @Rafa | |
-2016-07-13 | 2016-07-15 | | Provide comments and feedback | @Authors | |
-2016-07-18 | 2016-07-20 | | Address final comments | @Editors | |
-2016-07-20 | 2016-07-22 | | Prepare for submission | @Editors | |
+2016-07-08 | 2016-07-13 | | Address reviewers contributions and produce a final version | @Editors |
+2016-07-13 | 2016-07-13 | | Contact authors and share with them manuscript to get final comments | @Rafa |
+2016-07-13 | 2016-07-15 | | Provide comments and feedback | @Authors |
+2016-07-18 | 2016-07-20 | | Address final comments | @Editors |
+2016-07-20 | 2016-07-22 | | Prepare for submission | @Editors |
 
 
 
