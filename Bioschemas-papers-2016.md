@@ -38,8 +38,9 @@ From | To | Status | Action/Task | [R/A](https://en.wikipedia.org/wiki/Responsib
 2016-07-01 | 2016-07-08 | | Review and comment draft | @Reviewers |
 2016-07-08 | 2016-07-13 | | Address reviewers contributions and produce a final version | @Editors | |
 2016-07-13 | 2016-07-13 | | Contact authors and share with them manuscript to get final comments | @Rafa | |
-2016-07-13 | 2016-07-15 | | Address final comments | @Editors | |
-2016-07-18 | 2016-07-19 | | Prepare for submission | @Editors | |
+2016-07-13 | 2016-07-15 | | Provide comments and feedback | @Authors | |
+2016-07-18 | 2016-07-20 | | Address final comments | @Editors | |
+2016-07-20 | 2016-07-22 | | Prepare for submission | @Editors | |
 
 
 
