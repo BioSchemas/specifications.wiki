@@ -11,14 +11,16 @@ From | To | Status | Action/Task | [R/A](https://en.wikipedia.org/wiki/Responsib
 2016-06-15 | 2016-06-17 | - | Propose journals | @Editors | |
 2016-06-15 | 2016-06-17 | - | Propose preliminary title | @Editors | |
 2016-06-20 | 2016-06-20 | In progress | Propose paper structure/sections based on agreed objectives and suggest writers per section | @Rafa | |
-2016-06-21 | 2016-06-21 | | Discuss and agree paper structure/sections | @Editors | |
-2016-06-22 | 2016-06-24 | | Deliver a first draft | @Editors | |
-2016-06-22 | 2016-06-22 | | Propose a list of authors | @Rafa | |
-2016-06-22 | 2016-06-30 | | Discuss and agree the list of authors | @Editors | |
-2016-07-01 | 2016-07-01 | | Share draft with authors | @Rafa | | @Authors
-2016-07-01 | 2016-07-08 | | Review and comment draft | @Authors |
-2016-07-08 | 2016-07-13 | | Review authors contributions and produce a final version | @Editors | |
-2016-07-13 | 2016-07-15 | | Prepare for submission | @Editors | |
+2016-06-21 | 2016-06-23 | | Discuss and agree paper structure/sections | @Editors | |
+2016-06-23 | 2016-06-30 | | Deliver a first draft | @Editors | |
+2016-06-23 | 2016-06-23 | | Propose a list of authors | @Rafa | |
+2016-06-23 | 2016-06-30 | | Discuss and agree the list of authors | @Editors | |
+2016-07-01 | 2016-07-01 | | Share draft with reviewers | @Rafa | | @Reviewers
+2016-07-01 | 2016-07-08 | | Review and comment draft | @Reviewers |
+2016-07-08 | 2016-07-13 | | Address reviewers contributions and produce a final version | @Editors | |
+2016-07-13 | 2016-07-13 | | Contact authors and share with them manuscript to get final comments | @Rafa | |
+2016-07-13 | 2016-07-15 | | Address final comments | @Editors | |
+2016-07-18 | 2016-07-19 | | Prepare for submission | @Editors | |
 
 
 
