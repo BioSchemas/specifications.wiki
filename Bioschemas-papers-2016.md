@@ -1,6 +1,25 @@
 We agreed we are ready to write a publication about Bioschemas. We also decided we should provide an update of the last 3 workshops related to schema.org in the form of a publication. The two papers are quite different but ideally they should be published at the same time and reference each other. We would like to have ready both papers in a month time before the summer holidays.
 
-We will use this document to keep track of the writing progress
+We will use this document to keep track of the writing progress.
+
+# Status
+So far we have clarified the scope, the objectives and the structured and the people involved in writing the first draft of both papers. Now a group of editors are working on creating the first drafts. 
+
+# Papers
+ - Paper 1
+ - Paper 2
+
+# Relevant materials
+* [ELIXIR all hands metadata searching satellite](https://docs.google.com/document/d/11A9o3tv8ES43LenQ-Tvssu1YwEnLHdxRWixn9I-0S3E/edit?usp=sharing)
+* [ELIXIR all hands metadata searching satellite -  living doc](https://docs.google.com/document/d/1vcFfrvbRcgw9La3X1My3EE-Lm4kyAqzuxCSRp3xLdvo/edit?usp=sharing)
+* FORCE2016 [searchathon](https://force2016.sched.org/event/5wKH/research-data-searchathon?iframe=no)
+* [Schema.org for life sciences - ideas](https://docs.google.com/document/d/1N9-FTKL1GX2kmndIaSjbiJBxi0oykRYdJUjDkN2bFjE/edit?usp=sharing)
+* Google meeting, london - Datasets and citation 
+* [BioSchemas ECCB proposal](https://docs.google.com/document/d/16Gi5Z-tjlUC4LGcDvqlh9imjz-a2tYMo5RfTDDbUbk8/edit?usp=sharing)
+* [https://health-lifesci.schema.org/](https://health-lifesci.schema.org/) 
+* NIH BD2K bioCADDIE DAta Tag Suite (DATS) and its mapping to schema.org: [http://github.com/biocaddie/WG3-MetadataSpecifications](http://github.com/biocaddie/WG3-MetadataSpecifications)
+* A subset of slides of a longer keynote Carole gave at NSF Data and Software Citation Workshop [https://www.dropbox.com/s/4mdu8055m1bff9q/BioSchemasGOBLE-2016.pptx?dl=0](https://www.dropbox.com/s/4mdu8055m1bff9q/BioSchemasGOBLE-2016.pptx?dl=0)
+* The longer talk is here….from a long keynote Carole gave to NSF meeting [https://www.dropbox.com/s/xme2m8gdb6ehsfh/GOBLE-NSFSoftware-Data-Citation-2016.pptx?dl=0](https://www.dropbox.com/s/xme2m8gdb6ehsfh/GOBLE-NSFSoftware-Data-Citation-2016.pptx?dl=0) 
 
 # Timeline
 From | To | Status | Action/Task | [R/A](https://en.wikipedia.org/wiki/Responsibility_assignment_matrix) | [C](https://en.wikipedia.org/wiki/Responsibility_assignment_matrix) | [I](https://en.wikipedia.org/wiki/Responsibility_assignment_matrix)
