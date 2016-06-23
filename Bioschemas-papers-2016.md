@@ -7,7 +7,7 @@ So far we have clarified the scope, the objectives and the structured and the pe
 
 # Papers
 * [Paper 1 - Bioschemas](http://drive.google.com/open?id=1c9mLnQZN_ScHdY-tzTk7xPPZ9emfZhsNlWMJwNQU46Q)
-* [Paper 2 - Schema.org for Life Science**s](http://drive.google.com/open?id=10E9c6Gwfn-h8xK418niSvWi-Fo_ozkPkwcfp7Tli-5s)
+* [Paper 2 - Schema.org for Life Sciences](http://drive.google.com/open?id=10E9c6Gwfn-h8xK418niSvWi-Fo_ozkPkwcfp7Tli-5s)
 
 # Relevant materials
 * [ELIXIR all hands metadata searching satellite](https://docs.google.com/document/d/11A9o3tv8ES43LenQ-Tvssu1YwEnLHdxRWixn9I-0S3E/edit?usp=sharing)
