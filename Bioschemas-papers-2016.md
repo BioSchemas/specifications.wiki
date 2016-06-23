@@ -41,6 +41,7 @@ From | To | Status | Action/Task | Responsible | Informed
 2016-07-13 | 2016-07-15 | | Provide comments and feedback | @Authors |
 2016-07-18 | 2016-07-20 | | Address final comments | @Editors |
 2016-07-20 | 2016-07-22 | | Prepare for submission | @Editors |
+2016-07-22 | 2016-07-22 | | Submit | @Editors |
 
 
 
