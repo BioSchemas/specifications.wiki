@@ -20,6 +20,7 @@ So far we have clarified the scope, the objectives and the structured and the pe
 * NIH BD2K bioCADDIE DAta Tag Suite (DATS) and its mapping to schema.org: [http://github.com/biocaddie/WG3-MetadataSpecifications](http://github.com/biocaddie/WG3-MetadataSpecifications)
 * A subset of slides of a longer keynote Carole gave at NSF Data and Software Citation Workshop [https://www.dropbox.com/s/4mdu8055m1bff9q/BioSchemasGOBLE-2016.pptx?dl=0](https://www.dropbox.com/s/4mdu8055m1bff9q/BioSchemasGOBLE-2016.pptx?dl=0)
 * The longer talk is here….from a long keynote Carole gave to NSF meeting [https://www.dropbox.com/s/xme2m8gdb6ehsfh/GOBLE-NSFSoftware-Data-Citation-2016.pptx?dl=0](https://www.dropbox.com/s/xme2m8gdb6ehsfh/GOBLE-NSFSoftware-Data-Citation-2016.pptx?dl=0) 
+* R. V. Guha, Dan Brickley, and Steve Macbeth. 2016. Schema.org: evolution of structured data on the web. Commun. ACM 59, 2 (January 2016), 44-51. DOI=[http://dx.doi.org/10.1145/2844544](http://dx.doi.org/10.1145/2844544) 
 
 # Timeline
 From | To | Status | Action/Task | Responsible | Informed
