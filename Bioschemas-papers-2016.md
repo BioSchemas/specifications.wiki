@@ -33,18 +33,19 @@ From | To | Status | Action/Task | Responsible | Informed
 2016-06-15 | 2016-06-17 | - | Propose preliminary title | @Editors |
 2016-06-20 | 2016-06-20 | Done | Propose paper structure/sections based on agreed objectives and suggest writers per section | @Rafa |
 2016-06-21 | 2016-06-23 | Done | Discuss and agree paper structure/sections | @Editors |
-2016-06-23 | 2016-06-30 | | Deliver a first draft | @Editor |
-2016-06-23 | 2016-06-23 | | Propose a list of authors | @Rafa |
-2016-06-23 | 2016-06-30 | | Discuss and agree the list of authors | @Editors |
-2016-07-01 | 2016-07-04 | | Make sure the story flows among all the contributed sections | @Editors | 
-2016-07-05 | 2016-07-05 | | Share draft with reviewers | @Rafa | @Reviewers
-2016-07-05 | 2016-07-08 | | Review and comment draft | @Reviewers |
-2016-07-08 | 2016-07-13 | | Address reviewers contributions and produce a final version | @Editors |
-2016-07-13 | 2016-07-13 | | Contact authors and share with them manuscript to get final comments | @Rafa |
-2016-07-13 | 2016-07-15 | | Provide comments and feedback | @Authors |
-2016-07-18 | 2016-07-20 | | Address final comments | @Editors |
-2016-07-20 | 2016-07-22 | | Prepare for submission | @Editors |
-2016-07-22 | 2016-07-22 | | Submit | @Editors |
+2016-06-24 | 2016-08-30 | | SUMMER BREAK | |
+2016-08-30 | 2016-08-30 | | Deliver a first draft | @Editor |
+2016-09-05 | 2016-09-05 | | Propose a list of authors | @Rafa |
+2016-09-05 | 2016-09-09 | | Discuss and agree the list of authors | @Editors |
+2016-08-30 | 2016-09-09 | | Make sure the story flows among all the contributed sections | @Editors | 
+2016-08-30 | 2016-08-30 | | Share draft with reviewers | @Rafa | @Reviewers
+2016-08-30 | 2016-09-09 | | Review and comment draft | @Reviewers |
+2016-09-09 | 2016-09-16 | | Address reviewers contributions and produce a final version | @Editors |
+2016-09-19 | 2016-09-19 | | Contact authors and share with them manuscript to get final comments | @Rafa |
+2016-09-19 | 2016-09-30 | | Provide comments and feedback | @Authors |
+2016-10-03 | 2016-10-03 | | Address final comments | @Editors |
+2016-10-03 | 2016-10-03 | | Prepare for submission | @Editors |
+2016-10-03 | 2016-10-03 | | Submit | @Editors |
 
 
 
