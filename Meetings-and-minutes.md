@@ -3,7 +3,7 @@ Meeting | Date | Materials
 Birthday hands-on Meeting | [2016/11/08-09](https://docs.google.com/document/d/1lvcdF5PA_20kxlXjwDQf3pF0LnRabvdAkB1f-GXsvow/edit?usp=sharing) | 
 ELIXIR NETTAB Hackathon | [2016/10/24](http://www.igst.it/nettab/2016/programme/hackathon/) |
 ECCB Talk | 2016/09/07 |
-Bioschmeas ISMB Talk | 2016/07/08 | [Programme](https://www.iscb.org/cms_addon/conferences/ismb2016/technologytrack.php), [Talk](http://www.slideshare.net/NiallBeard/ismb-bioschemas-presentation)
+ISMB Talk | 2016/07/08 | [Programme](https://www.iscb.org/cms_addon/conferences/ismb2016/technologytrack.php), [Talk](http://www.slideshare.net/NiallBeard/ismb-bioschemas-presentation)
 TC | [2016/06/29](https://docs.google.com/document/d/1UdQNHXqS3b29fCoTJYh02Xje44UaUukKB52Ok4I6JC4/edit?usp=sharing) | 
 Schema.org datasets for life sciences meeting | [2016/05/16](https://docs.google.com/document/d/1ao00iKxxWglNkXKdGsdAUORU3OQ6-Tdo9t_hvF-98X0/edit?usp=sharing) |
 FORCE2016 searchathon | [2016/04/17](https://docs.google.com/document/d/1vcFfrvbRcgw9La3X1My3EE-Lm4kyAqzuxCSRp3xLdvo/edit?usp=sharing) | [Schema.org structured data for life sciences](https://drive.google.com/open?id=0Bw_p-HKWUjHoUWdwUHE2VGxPNjQ)
