@@ -22,6 +22,8 @@ So far we have clarified the scope, the objectives and the structured and the pe
 * The longer talk is here….from a long keynote Carole gave to NSF meeting [https://www.dropbox.com/s/xme2m8gdb6ehsfh/GOBLE-NSFSoftware-Data-Citation-2016.pptx?dl=0](https://www.dropbox.com/s/xme2m8gdb6ehsfh/GOBLE-NSFSoftware-Data-Citation-2016.pptx?dl=0) 
 * R. V. Guha, Dan Brickley, and Steve Macbeth. 2016. Schema.org: evolution of structured data on the web. Commun. ACM 59, 2 (January 2016), 44-51. DOI=[http://dx.doi.org/10.1145/2844544](http://dx.doi.org/10.1145/2844544) 
 * [NETTAB bioschemas proposal](https://docs.google.com/document/d/141VO03SGAPjzMV9HZVo0pOnqPnpI9AA__cA6JdsFShU/edit#)
+* Meusel, Robert, Christian Bizer, and Heiko Paulheim. "A web-scale study of the adoption and evolution of the schema. org vocabulary over time." Proceedings of the 5th International Conference on Web Intelligence, Mining and Semantics. ACM, 2015. [link](http://dl.acm.org/citation.cfm?id=2797124)
+* [Schema.org – U.S. 2014: Rich Snippets With HTML Microdata And RDF](http://www.searchmetrics.com/knowledge-base/schema/)
 
 # Timeline
 From | To | Status | Action/Task | Responsible | Informed
