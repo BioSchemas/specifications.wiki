@@ -1,7 +1,8 @@
 Meeting | Date | Materials
 --- | --- | ---
 Birthday hands-on Meeting | [2016/11/08-09](https://docs.google.com/document/d/1lvcdF5PA_20kxlXjwDQf3pF0LnRabvdAkB1f-GXsvow/edit?usp=sharing) | 
-ELIXIR NETTAB Hackathon | [2016/10/24](http://www.igst.it/nettab/2016/programme/hackathon/) |
+ELIXIR NETTAB Workshop | [2016/10/25-26](http://www.igst.it/nettab/2016/programme/scientific-programme/) | [Bioschemas Presentation](https://github.com/robertopreste/bioschemas_nettab2016)
+ELIXIR NETTAB Hackathon | [2016/10/24](http://www.igst.it/nettab/2016/programme/hackathon/) | 
 ECCB Talk | 2016/09/07 |
 ISMB Talk | 2016/07/08 | [Programme](https://www.iscb.org/cms_addon/conferences/ismb2016/technologytrack.php), [Talk](http://www.slideshare.net/NiallBeard/ismb-bioschemas-presentation)
 TC | [2016/06/29](https://docs.google.com/document/d/1UdQNHXqS3b29fCoTJYh02Xje44UaUukKB52Ok4I6JC4/edit?usp=sharing) | 
