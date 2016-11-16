@@ -1,6 +1,6 @@
 Meeting | Date | Materials
 --- | --- | ---
-Birthday hands-on Meeting | [2016/11/08-09](https://docs.google.com/document/d/1lvcdF5PA_20kxlXjwDQf3pF0LnRabvdAkB1f-GXsvow/edit?usp=sharing) | [Bioschemas + TeSS presentation](http://www.slideshare.net/NiallBeard/bioschemas-tess-integration-rothamsted-hackathon-2016)
+Birthday hands-on Meeting | [2016/11/08-09](https://docs.google.com/document/d/1lvcdF5PA_20kxlXjwDQf3pF0LnRabvdAkB1f-GXsvow/edit?usp=sharing) | [Bioschemas + TeSS presentation](http://www.slideshare.net/NiallBeard/bioschemas-tess-integration-rothamsted-hackathon-2016) - [Bioschemas + Datasets presentation](http://www.slideshare.net/agbeltran/datasets-with-bioschemas?qid=a4cc661a-b213-4f57-b5bc-3b057891374f&v=&b=&from_search=2)
 ELIXIR NETTAB Workshop | [2016/10/25-26](http://www.igst.it/nettab/2016/programme/scientific-programme/) | [Bioschemas Presentation](https://github.com/robertopreste/bioschemas_nettab2016)
 ELIXIR NETTAB Hackathon | [2016/10/24](http://www.igst.it/nettab/2016/programme/hackathon/) | 
 ECCB Talk | 2016/09/07 |
