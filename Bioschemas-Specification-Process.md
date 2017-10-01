@@ -26,6 +26,8 @@ To record the decisions your team has reached follow these steps:
 2. Open the Mapping template and you will find the following structure.
 
 ![Bioschemas Tools Mapping empty file](https://github.com/BioSchemas/_specifications/blob/master/img/mapping_empty_file.png)
+  + **Subtitle**: Short description of the specification.
+  + **Description**: Extended specification description. **If you want to have links in your text, add them in markdown format.** 
   + **schema.org**: These columns are copy-pasted from a schema.org type definition page.
     - **Property:** Name of the property from the selected schema.org type.
     - **Expected Type:** Expected type for the property suggested by schema.org selected type.
@@ -48,12 +50,12 @@ To record the decisions your team has reached follow these steps:
       - **Match:** If the use case matches with a Schema.org property.
       - **No Match:** If the property doesn't match with the Schema.org Property.
       - **Partial Match**: If the Use Case Property doesn't match perfectly but is a close connection with the Schema.org property.
-      
-3. Go to the schema.org and find the definition of the type you want to reuse in the Bioschemas Structure.
-In their Use Case Study, the Tools Specification identified that the Schema.org Type [SoftwareApplication](http://schema.org/SoftwareApplication) was the best fit for their use cases.
-![Schema.org Type Definition](https://github.com/BioSchemas/_specifications/blob/master/img/schema_org_type.png)
 
-4. Copy the Type definition table, starting from the first Property, but **do not copy the table headers**.
+3. Go to the schema.org and find the definition of the type you want to reuse in the Bioschemas Structure, return to the mapping file and replace the text **<schema.org Type>** in merged cell (A6 to C6)  with the Type name you want to reuse.
+![Schema.org extented Type](https://github.com/BioSchemas/_specifications/blob/master/img/schema_org_ext_type.png)
+In their Use Case Study, the Tools Specification identified that the Schema.org Type [SoftwareApplication](http://schema.org/SoftwareApplication) was the best fit for their use cases.
+
+4. Copy the Type definition table form schema.org, starting from the first Property, but **do not copy the table headers**.
 For the Tool example, SoftwareApplication should look like this:
 
 ![Copy Schema.org Type Definition](https://github.com/BioSchemas/_specifications/blob/master/img/schema_org_type_copy.png)
