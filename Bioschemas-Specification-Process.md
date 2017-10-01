@@ -1,6 +1,6 @@
 This repository will help people interested in defining a Bioschemas Specification. Here you will find all the templates and documentation needed to be familiar with the Specification Process. This process starts with the Use Case Study and finish with the RDFa generation.
 
-![Bioschemas Specification Process](../master/img/specification_process.jpg)
+![Bioschemas Specification Process](https://github.com/BioSchemas/_specifications/blob/master/img/specification_process.jpg)
 > If you want to modify the flow chart, [click here](https://drive.google.com/file/d/0B9lW_BhBep0Tay1XTndCaV9GSnc/view?usp=sharing), change the image file called **specification_process.jpg** in the **img** folder.
 
 
@@ -25,7 +25,7 @@ To record the decisions your team has reached follow these steps:
 
 2. Open the Mapping template and you will find the following structure.
 
-![Bioschemas Tools Mapping empty file](../master/img/mapping_empty_file.png)
+![Bioschemas Tools Mapping empty file](https://github.com/BioSchemas/_specifications/blob/master/img/mapping_empty_file.png)
   + **schema.org**: These columns are copy-pasted from a schema.org type definition page.
     - **Property:** Name of the property from the selected schema.org type.
     - **Expected Type:** Expected type for the property suggested by schema.org selected type.
@@ -51,22 +51,22 @@ To record the decisions your team has reached follow these steps:
       
 3. Go to the schema.org and find the definition of the type you want to reuse in the Bioschemas Structure.
 In their Use Case Study, the Tools Specification identified that the Schema.org Type [SoftwareApplication](http://schema.org/SoftwareApplication) was the best fit for their use cases.
-![Schema.org Type Definition](../master/img/schema_org_type.png)
+![Schema.org Type Definition](https://github.com/BioSchemas/_specifications/blob/master/img/schema_org_type.png)
 
 4. Copy the Type definition table, starting from the first Property, but **do not copy the table headers**.
 For the Tool example, SoftwareApplication should look like this:
 
-![Copy Schema.org Type Definition](../master/docs/img/schema_org_type_copy.png)
+![Copy Schema.org Type Definition](https://github.com/BioSchemas/_specifications/blob/master/img/schema_org_type_copy.png)
 
 5. Then paste into your mapping Spreadsheet starting in **A7 Cell**.
 For the Tools Specification you would have something like this:
 
-![Pasting Schema.org Type Definition to the mapping Template](../master/docs/img/schema_org_paste_template.png)
+![Pasting Schema.org Type Definition to the mapping Template](https://github.com/BioSchemas/_specifications/blob/master/img/schema_org_paste_template.png)
 
 
 6. Fill all the Use Cases for this Specification.
 For the Tools Specification you would have something like this:
-![Filling the Use Cases in the Mapping Template](../master/docs/img/fill_mapping_template_UC.png)
+![Filling the Use Cases in the Mapping Template](https://github.com/BioSchemas/_specifications/blob/master/img/fill_mapping_template_UC.png)
 
   > The template gives you different colours for the Use Case Matching (Dark blue for Match, light blue for Partial Match and light orange for No Match).
 
@@ -88,12 +88,12 @@ For the Tools Specification you would have something like this:
       - **Mixed list**
             ```uberon: http://purl.obolibrary.org/obo/uberon.owl, term1, onto2:http: //onto2.com, term2, emap: http://purl.obolibrary.org/obo/emap.owl, term3``` 
             For the Tools Specification you would have something like this.
-               ![Fill the Bioschemas Fields](../master/docs/img/bioschemas_mapping.png)
+               ![Fill the Bioschemas Fields](https://github.com/BioSchemas/_specifications/blob/master/img/bioschemas_mapping.png)
 
 8. Go to the **Bioschemas fields** sheet to view the summary of your mapping
 For the Tools Specification you would have something like this:
 
-![Mapping Summary](../master/img/mapping_summary.png)
+![Mapping Summary](https://github.com/BioSchemas/_specifications/blob/master/img/mapping_summary.png)
 
 
 ## SPECIFICATION
