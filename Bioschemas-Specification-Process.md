@@ -73,7 +73,7 @@ For the Tools Specification you would have something like this:
   > The template gives you different colours for the Use Case Matching (Dark blue for Match, light blue for Partial Match and light orange for No Match).
 
 7. Fill the Bioschemas Fields
-  + **bioschemas:** These columns are defined for the properties that will be in the Bioschemas Specification file.
+ **bioschemas:** These columns are defined for the properties that will be in the Bioschemas Specification file.
     1. **BSC Description:** A short description of what this propery describes.
     1. **Marginality:** The template gives three options for the property specification of the new Bioschemas Type: Minimum, Recommended or Optional. 
     1. **Cardinality:**	The template gives you the two possible cardinalities in a Bioschemas Specification (ONE or Many).
@@ -85,12 +85,14 @@ For the Tools Specification you would have something like this:
             ```term1, term2, term3```
 
       - **Ontology list**
-            ```uberon: http://purl.obolibrary.org/obo/uberon.owl, emap: http://purl.obolibrary.org/obo/emap.owl```
+            ```uberon: http://purl.obolibrary.org/obo/uberon.owl, 
+               emap: http://purl.obolibrary.org/obo/emap.owl```
 
       - **Mixed list**
-            ```uberon: http://purl.obolibrary.org/obo/uberon.owl, term1, onto2:http: //onto2.com, term2, emap: http://purl.obolibrary.org/obo/emap.owl, term3``` 
+            ```uberon: http://purl.obolibrary.org/obo/uberon.owl, term1, onto2:http: //onto2.com, term2, 
+               emap: http://purl.obolibrary.org/obo/emap.owl, term3``` 
             For the Tools Specification you would have something like this.
-               ![Fill the Bioschemas Fields](https://github.com/BioSchemas/_specifications/blob/master/img/bioschemas_mapping.png)
+![Bioschemas Fields example](https://github.com/BioSchemas/_specifications/blob/master/img/bioschemas_mapping.png)
 
 8. Go to the **Bioschemas fields** sheet to view the summary of your mapping
 For the Tools Specification you would have something like this:
