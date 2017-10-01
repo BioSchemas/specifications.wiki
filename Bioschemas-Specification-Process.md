@@ -1,4 +1,3 @@
-# Bioschemas Specification Process
 This repository will help people interested in defining a Bioschemas Specification. Here you will find all the templates and documentation needed to be familiar with the Specification Process. This process starts with the Use Case Study and finish with the RDFa generation.
 
 ![Bioschemas Specification Process](../master/docs/img/specification_process.jpg)
