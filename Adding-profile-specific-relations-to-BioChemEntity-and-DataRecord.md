@@ -1,6 +1,6 @@
 # Status
 
-I'm writing out this document to try and get it straight in my (justinccdev) head as to how we are adding Bioschemas specific relations to the `BioChemEntity` and `DataRecord` types, as this is particularly important both for publishers or generic life sciences data such as the [InterMine](http://intermine.org) platform and general life sciences search applications such as [Buzzbang](https://github.com/justinccdev/bsbang-crawler).  As such, it is partial and incomplete, and may be repeating stuff already known or need correction, so if you like, please feel free to edit this document in whatever way necessary and add yourself as a contributor.
+I'm (@justinccdev) writing out this document to try and get it straight in my head as to how we are adding Bioschemas specific relations to the `BioChemEntity` and `DataRecord` types, as this is particularly important both for publishers or generic life sciences data such as the [InterMine](http://intermine.org) platform and general life sciences search applications such as [Buzzbang](https://github.com/justinccdev/bsbang-crawler).  As such, it is partial and incomplete, and may be repeating stuff already known or need correction, so if you like, please feel free to edit this document in whatever way necessary and add yourself as a contributor.
 
 # Contributors 
 
@@ -78,3 +78,14 @@ The `BioChemEntity` and `DataRecord` Bioschemas types already have an `additiona
   ]
 }
 ```
+
+The possible pros of this approach are that:
+* It's the easiest one where biobanks (hosting samples) can publish information.  They don't have to agree on any pre-defined terms.
+* All information is in the document itself.  Links can be present but we don't rely on them to furnish useful data (unlike the Linked Data approach).
+
+Possible cons:
+* It doesn't allow easy use of existing validation tools for relations allow by a particular Bioschemas BioChemEntity profile (e.g. protein)
+* Information ends up being repeated (e.g. category code name)
+* Adding information in other languages (e.g. translations of category code name) inflates file sizes.
+
+# 
