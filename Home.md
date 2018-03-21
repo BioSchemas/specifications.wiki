@@ -14,5 +14,8 @@ We use this bioschemas repository to create tasks as well as raise ideas, issues
 
 [[Meetings and Minutes]]
 
+## Technical 
+[[Adding profile specific relations to BioChemEntity and DataRecord]]
+
 ## Groups
 [[Training Material Group]]
