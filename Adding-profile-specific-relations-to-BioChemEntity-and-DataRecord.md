@@ -5,7 +5,7 @@ I'm (@justinccdev) writing out this document to try and get it straight in my he
 # Authors 
 
 * [Justin Clark-Casey](http://justincc.org)
-* [Leyla Garcia](https://github.com/ljgarcia) Just some minor editions
+* [Leyla Garcia](https://github.com/ljgarcia) Additional details on BioChemEntity, DataRecord and customized types, i.e., profiles.
 * Everybody who contributed to the discussions or examples linked by this doc
 
 # Introduction
