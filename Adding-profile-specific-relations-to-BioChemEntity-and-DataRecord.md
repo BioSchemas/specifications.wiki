@@ -157,4 +157,5 @@ Arguably, it may not even be that important to get the absolutely best structure
 
 # References
 * [The original discussion on additionalProperty and direct relations by Alasdair and others](https://lists.w3.org/Archives/Public/public-bioschemas/2017Nov/0001.html)
+* [A recent discussion on how to specify profile specific relations for samples](https://lists.w3.org/Archives/Public/public-bioschemas/2018Mar/0028.html)
 * [Schema.org: Evolution of Structured Data on the Web](https://queue.acm.org/detail.cfm?id=2857276) - good background reading for the philosophical approach of schema.org
