@@ -84,8 +84,71 @@ The possible pros of this approach are that:
 * All information is in the document itself.  Links can be present but we don't rely on them to furnish useful data (unlike the Linked Data approach).
 
 Possible cons:
-* It doesn't allow easy use of existing validation tools for relations allow by a particular Bioschemas BioChemEntity profile (e.g. protein)
+* It doesn't allow easy use of existing validation tools for relations allow by a particular Bioschemas `BioChemEntity` profile (e.g. protein)
 * Information ends up being repeated (e.g. category code name)
 * Adding information in other languages (e.g. translations of category code name) inflates file sizes.
 
-# 
+## 2. Add additonal relations directly
+One can also add relations from arbitrary schema directly, either inline or through a mechanism such as [an additional JSON-LD context](https://www.w3.org/TR/json-ld/#advanced-context-usage). For instance, an extreme example of the above would define a `SamplesDataRecord` type to act as a 'profile' of `DataRecord` and specific a diagnosisAvailable relation.  The embedded JSON-LD may become
+
+```
+{
+    "@context": ["http://schema.org", "http://bioschemas.org/samples"],
+    "@type": ["SampleDataRecord"],
+    "diagnosisAvailable": [
+        "http://purl.bioontology.org/ontology/ICD10/C00-C97.9",
+        "http://purl.bioontology.org/ontology/ICD10/D00-D09.9"
+    ]  
+}
+```
+
+with a file hosted at `http://bioschemas.org/samples` containing the following
+
+```
+{
+  "@context": {
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+  },
+  "@graph": [
+    "@id"; "http://bioschemas.org/samples",
+    {
+      "@id": "http://bioschemas.org/samples/SampleDataRecord",
+      "@type": "rdfs:Class",
+      "rdfs:subClassOf": { "@id": "http://schema.org/DataRecord" }
+    }
+    {
+      "@id": "http://bioschemas.org/samples/diagnosisAvailable",
+      "@type": "rdfs:Property",
+      "rdfs:label": "Diagnosis available",
+      "http://schema.org/domainIncludes": [
+        {
+          "@id": "http://bioschemas.org/samples/SamplesDataRecord"
+        },
+      "http://schema.org/rangeIncludes": [
+        {
+          "@id", "http://schema.org/URL"
+        }
+      ]
+    }
+  ]
+}
+```
+
+This is an extremely example and relies on an application possibly visiting URLs such as `http://purl.bioontology.org/ontology/ICD10/C00-C97.9` and retrieving structured data that the name of `http://purl.bioontology.org/ontology/ICD10/C00-C97.9` is `Malignant neoplasms` and its code `C00-C97.9`, etc.
+
+Possible pros of this approach:
+* Using existing validation tools should be easier, for example that `SampleDataRecord` is a recognized bioschemas profile and that `diagnosisAvailable` is a recognized relation in it, rather than  having to code something custom if `additionalProperty` entries need validation.
+* Information such as `name` and `codeValue` can be retrieved from a single canonical location rather than repeated in the text, possibly with mistakes.
+* Easier to put different language translations in a central file such as `http://bioschemas.org/samples`
+
+Possible cons:
+* More complex for people doing Bioschemas markup, which is a much larger number with lower technical capacity than those writing consuming applications.
+* Not so easy to add arbitrary properties not already defined upfront in Bioschemas.  It is possible through direct inlining of vocabulary or additional contexts, but this is adding complexity and possible dependencies on further files in addition to `http://bioschemas.org/samples`
+* `http://bioschemas.org/samples` needs to be permanently and reliably available (though possibly could be served out of a github location instead).
+
+# Discussion
+(*This discussion is currently from my (justinccdev) pov, so subjective*)
+
+It's an important point that direct specification of relations looks more complicated and a bit less flexible.  An important goal of schema.org and hence Bioschemas, as discussed in [Schema.org: Evolution of Structured Data on the Web](https://queue.acm.org/detail.cfm?id=2857276), is that markup is easy for database publishers to create and developers often do it by adapting examples.  The onus is on data consumers to do more legwork in cleaning things up and putting data together, as opposed to the Linked Data approach which puts more burden on the publishers.  Hence, it may be better in certain situations (?) such as samples to use the `additionalProperty` mechanism which is relatively simple for data publishers to implement.
+
+However, there's no reason that both approaches can't be used simultaneously in Bioschemas.  It may be better to use a direct specification approach where relations are well-known (such as amino acid sequence in proteins), to allow easier validation and make published data quality higher.
