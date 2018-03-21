@@ -50,7 +50,7 @@ For a `DataRecord`, so far we do not have any profiles. DataRecords are linked t
 
 There are mechanisms for linking `DataRecords` to `BioChemEntities` rather than embedding a `BioChemEntity` through [JSON-LD's @id mechanism](https://stackoverflow.com/questions/34761970/schema-org-json-ld-reference/34776122#34776122).  For a more extensive but slightly out-of-date DataRecord example see [this page](https://github.com/BioSchemas/specifications/blob/master/DataRecord/examples/uniprot_jsonld.json).
 
-# Specifying relations for a particular type (profile) of `BioChemEntity` or `DataRecord`
+# Specifying relations for a customized type (profile) of `BioChemEntity` or `DataRecord`
 
 So once we know the customized type (profile) for a `BioChemEntity` or `DataRecord`, how do we give it protein or sample specific relations (for example)?  Whilst there has been [extensive](https://lists.w3.org/Archives/Public/public-bioschemas/2017Nov/0076.html) [discussion](https://lists.w3.org/Archives/Public/public-bioschemas/2017Nov/0001.html) on this question, I (justinccdev) don't believe it has yet been fully resolved.  The 2 main alternatives are
 
