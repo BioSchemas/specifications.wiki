@@ -14,16 +14,16 @@ I'm (@justinccdev) writing out this document to try and get it straight in my he
 
 Many of the Bioschemas [specifications](http://bioschemas.org/specifications/) use existing schema.org types such as `DataCatalog` and make them suitable for Bioschemas purposes by making certain relations mandatory, controlling their cardinality, etc.  However, [`BioChemEntity`](http://bioschemas.org/types/BioChemEntity/specification/) and [`DataRecord`](http://bioschemas.org/types/DataRecord/specification/) are new types; while the former is designed specifically for the life sciences, the latter is generic enough to be broadly adopted (there is also `LabProtocol` but I'm not so familiar with that so we won't further discuss it here).  BioChemEntity aims to describe biological, chemical and biochemical entities, while DataRecord makes it easier to associate BioChemEntities to data records probably grouped together in a dataset or data catalog.
 
-The common relations on `BioChemEntity` and `DataRecord` are generic (*contains*, *isContainedIn*, *isBasisFor*) etc.  How do we specify that a particular `BioChemEntity` is a protein, or that a particular `DataRecord` is for a sample?  Furthermore, how do we then give a protein `BioChemEntity` protein-specific relations such as amino acid sequence, or a sample `DataRecord` diagnoses available?
+The common relations on `BioChemEntity` and `DataRecord` are generic (*contains*, *isContainedIn*, *isBasisFor*) etc.  (1) How do we specify that a particular `BioChemEntity` is a protein, or that a particular `DataRecord` is for a sample?  Furthermore, (2) how do we then give a protein `BioChemEntity` protein-specific relations such as amino acid sequence, or a sample `DataRecord` diagnoses available?
 
 # Specifying the type of a `BioChemEntity` or `DataRecord`
 
-For the first question, in `BioChemEntity` we are using the schema.org `Thing.additionalType` relation, where the URL is an ontology term denoting the entity.  For a protein `BioChemEntity` this is something like
+For the first question, in `BioChemEntity` we offer profiles, i.e., customizations of BioChemEntity, and together with them we propose an official supported type from a well-known ontology. Any other type of interest for data providers can be specify via the schema.org `Thing.additionalType` relation, where the URL is an ontology/schema/controlled vocabulary term denoting the entity.  For a protein `BioChemEntity` this is something like
 
 ```
 {
     "@context": "http://schema.org",
-    "@type": "BioChemEntity",
+    "@type": ["BioChemEntity", "http://purl.obolibrary.org/obo/PR_000000001"],
     "additionalType": "http://semanticscience.org/resource/SIO_010043",
     "identifier": "P00519",
     "name": "ABL1",
@@ -31,9 +31,9 @@ For the first question, in `BioChemEntity` we are using the schema.org `Thing.ad
 }
 ```
 
-In this case, `http://semanticscience.org/resource/SIO_010043` is a Semanticscience Integrated Ontology (SIO) term for protein.  See [here](https://github.com/BioSchemas/specifications/blob/master/Protein/examples/ProteinEntity_jsonld.json) for a more extensive protein example.
+In this case, `http://purl.obolibrary.org/obo/PR_000000001` is the official type for entities under the Protein profile while `http://semanticscience.org/resource/SIO_010043` is a Semanticscience Integrated Ontology (SIO) term for protein.  See [here](https://github.com/BioSchemas/specifications/blob/master/Protein/examples/ProteinEntity-with-context_jsonld.json) for a more extensive protein example.
 
-For a `DataRecord` the type is denoted by a `Thing.mainEntity`, its relation to the thing that its about (often a `BioChemEntity`). Something like
+For a `DataRecord`, so far we do not have any profiles. DataRecords are linked to BioChemEntities via `Thing.mainEntity`; therefore it is possible to know the, let's say, underlined type by navigating to their corresponding BioChemEntity. Something like
 
 ```
 {
@@ -41,7 +41,7 @@ For a `DataRecord` the type is denoted by a `Thing.mainEntity`, its relation to 
   "@id": "http://www.identifiers.org/uniprot/P00519",
   "identifier": "P00519",
   "mainEntity": {
-    "@type": "BioChemEntity",
+    "@type": ["BioChemEntity","http://purl.obolibrary.org/obo/PR_000000001"],
     "additionalType": "http://semanticscience.org/resource/SIO_010043",
     "identifier": "P00519",
     "name": "Tyrosine-protein kinase ABL1"
@@ -52,7 +52,7 @@ There are mechanisms for linking `DataRecords` to `BioChemEntities` rather than 
 
 # Specifying relations for a particular type (profile) of `BioChemEntity` or `DataRecord`
 
-So once we know the type (profile) or a `BioChemEntity` or `DataRecord`, how do we give it protein or sample specific relations (for example)?  Whilst there has been [extensive](https://lists.w3.org/Archives/Public/public-bioschemas/2017Nov/0076.html) [discussion](https://lists.w3.org/Archives/Public/public-bioschemas/2017Nov/0001.html) on this question, I (justinccdev) don't believe it has yet been fully resolved.  The 2 main alternatives are
+So once we know the customized type (profile) for a `BioChemEntity` or `DataRecord`, how do we give it protein or sample specific relations (for example)?  Whilst there has been [extensive](https://lists.w3.org/Archives/Public/public-bioschemas/2017Nov/0076.html) [discussion](https://lists.w3.org/Archives/Public/public-bioschemas/2017Nov/0001.html) on this question, I (justinccdev) don't believe it has yet been fully resolved.  The 2 main alternatives are
 
 ## 1. Use the `BioChemEntity.additionalProperty` and `DataRecord.additionalProperty` mechanisms
 
