@@ -2,7 +2,7 @@
 
 I'm (@justinccdev) writing out this document to try and get it straight in my head as to how we are adding Bioschemas specific relations to the `BioChemEntity` and `DataRecord` types, as this is particularly important both for publishers or generic life sciences data such as the [InterMine](http://intermine.org) platform and general life sciences search applications such as [Buzzbang](https://github.com/justinccdev/bsbang-crawler).  As such, it is partial and incomplete, and may be repeating stuff already known or need correction, so if you like, please feel free to edit this document in whatever way necessary and add yourself as a contributor.
 
-# Contributors 
+# Authors 
 
 * [Justin Clark-Casey](http://justincc.org)
 * Everybody who contributed to the discussions or examples linked by this doc
