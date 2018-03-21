@@ -18,7 +18,7 @@ The common relations on `BioChemEntity` and `DataRecord` are generic (*contains*
 
 # Specifying the type of a `BioChemEntity` or `DataRecord`
 
-For the first question, in `BioChemEntity` we offer profiles, i.e., customizations of BioChemEntity, and together with them we propose an official supported type from a well-known ontology. Any other type of interest for data providers can be specify via the schema.org `Thing.additionalType` relation, where the URL is an ontology/schema/controlled vocabulary term denoting the entity.  For a protein `BioChemEntity` this is something like
+For the first question, in Bioschemas we offer profiles for `BioChemEntity`, i.e., customizations of BioChemEntity, and together with them we propose an official supported type from a well-known ontology. Any other type of interest for data providers can be specify via the schema.org `Thing.additionalType` relation, where the URL is an ontology/schema/controlled vocabulary term denoting the entity.  For a protein `BioChemEntity` this is something like
 
 ```
 {
