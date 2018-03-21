@@ -7,8 +7,11 @@ We use this bioschemas repository to create tasks as well as raise ideas, issues
 # Topics
 ## General
 [[Bioschemas Open Consultation]]
+
 [[Bioschemas Papers 2016]]
+
 [[Bioschemas Specification Process]]
+
 [[Meetings and Minutes]]
 
 ## Groups
