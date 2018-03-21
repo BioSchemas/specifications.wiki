@@ -5,13 +5,14 @@ I'm (@justinccdev) writing out this document to try and get it straight in my he
 # Authors 
 
 * [Justin Clark-Casey](http://justincc.org)
+* [Leyla Garcia](https://github.com/ljgarcia) Just some minor editions
 * Everybody who contributed to the discussions or examples linked by this doc
 
 # Introduction
 
-[Bioschemas](http://bioschemas.org) is an initiative to embed [schema.org](https://schema.org)-like metadata in webpages.  This will promote use-cases such as improved findability of life sciences information.
+[Bioschemas](http://bioschemas.org) is an initiative to embed [schema.org](https://schema.org)-like metadata in webpages related to life sciences.  This will promote use-cases such as improved findability of life sciences information.
 
-Many of the Bioschemas [specifications](http://bioschemas.org/specifications/) use existing schema.org types such as `DataCatalog` and make them suitable for Bioschemas purposes by making certain relations mandatory, controlling their cardinality, etc.  However, [`BioChemEntity`](http://bioschemas.org/types/BioChemEntity/specification/) and [`DataRecord`](http://bioschemas.org/types/DataRecord/specification/) are new types designed specifically for the life sciences (there is also `LabProtocol` but I'm not so familiar with that so we won't further discuss it here).  These are types that aim to describe biological and chemical entities, and the data records associated with them.
+Many of the Bioschemas [specifications](http://bioschemas.org/specifications/) use existing schema.org types such as `DataCatalog` and make them suitable for Bioschemas purposes by making certain relations mandatory, controlling their cardinality, etc.  However, [`BioChemEntity`](http://bioschemas.org/types/BioChemEntity/specification/) and [`DataRecord`](http://bioschemas.org/types/DataRecord/specification/) are new types; while the former is designed specifically for the life sciences, the latter is generic enough to be broadly adopted (there is also `LabProtocol` but I'm not so familiar with that so we won't further discuss it here).  BioChemEntity aims to describe biological, chemical and biochemical entities, while DataRecord makes it easier to associate BioChemEntities to data records probably grouped together in a dataset or data catalog.
 
 The common relations on `BioChemEntity` and `DataRecord` are generic (*contains*, *isContainedIn*, *isBasisFor*) etc.  How do we specify that a particular `BioChemEntity` is a protein, or that a particular `DataRecord` is for a sample?  Furthermore, how do we then give a protein `BioChemEntity` protein-specific relations such as amino acid sequence, or a sample `DataRecord` diagnoses available?
 
