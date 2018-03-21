@@ -154,3 +154,7 @@ It's an important point that direct specification of relations looks more compli
 However, there's no reason that both approaches can't be used simultaneously in Bioschemas.  It may be better to use a direct specification approach where relations are well-known (such as amino acid sequence in proteins), to allow easier validation and make published data quality higher.
 
 Arguably, it may not even be that important to get the absolutely best structure initially, as long as data publishers broadly agree on how they structured the embedded data, so that data consumers have something better to work with than scraping the webpage (even just having the data in a `<script type="application/ld+json">` may be a significant benefit).  When there is some data and people are using it, that provides the justification to spend more time on improving the representation if necessary.
+
+# References
+* [The original discussion on additionalProperty and direct relations by Alasdair and others](https://lists.w3.org/Archives/Public/public-bioschemas/2017Nov/0001.html)
+* [Schema.org: Evolution of Structured Data on the Web](https://queue.acm.org/detail.cfm?id=2857276) - good background reading for the philosophical approach of schema.org
