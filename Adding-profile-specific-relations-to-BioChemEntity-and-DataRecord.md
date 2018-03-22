@@ -1,6 +1,8 @@
 # Status
 
-I'm (@justinccdev) writing out this document to try and get it straight in my head as to how we are adding Bioschemas specific relations to the `BioChemEntity` and `DataRecord` types, as this is particularly important both for publishers or generic life sciences data such as the [InterMine](http://intermine.org) platform and general life sciences search applications such as [Buzzbang](https://github.com/justinccdev/bsbang-crawler).  As such, it is partial and incomplete, and may be repeating stuff already known or need correction, so if you like, please feel free to edit this document in whatever way necessary and add yourself as a contributor.
+This document aims to help explain how we are adding Bioschemas specific relations to the `BioChemEntity` and `DataRecord` types, as this is particularly important both for publishers of generic life sciences data (such as the [InterMine](http://intermine.org) platform) and general life sciences search applications such as [Buzzbang](https://github.com/justinccdev/bsbang-crawler).  Please feel free to edit this document as necessary and add yourself  as a contributor.
+
+Many of the examples here refer to the [`Protein` specification](http://bioschemas.org/specifications/Protein/specification/), which is a Bioschemas profile of the [`BioChemEntity` type](http://bioschemas.org/types/BioChemEntity/specification/)
 
 # Authors 
 
@@ -12,9 +14,9 @@ I'm (@justinccdev) writing out this document to try and get it straight in my he
 
 [Bioschemas](http://bioschemas.org) is an initiative to embed [schema.org](https://schema.org)-like metadata in webpages related to life sciences.  This will promote use-cases such as improved findability of life sciences information.
 
-Many of the Bioschemas [specifications](http://bioschemas.org/specifications/) use existing schema.org types such as `DataCatalog` and make them suitable for Bioschemas purposes by making certain relations mandatory, controlling their cardinality, etc.  However, [`BioChemEntity`](http://bioschemas.org/types/BioChemEntity/specification/) and [`DataRecord`](http://bioschemas.org/types/DataRecord/specification/) are new types; while the former is designed specifically for the life sciences, the latter is generic enough to be broadly adopted (there is also `LabProtocol` but I'm not so familiar with that so we won't further discuss it here).  BioChemEntity aims to describe biological, chemical and biochemical entities, while DataRecord makes it easier to associate BioChemEntities to data records probably grouped together in a dataset or data catalog.
+Many of the Bioschemas [specifications](http://bioschemas.org/specifications/) use existing schema.org types such as `DataCatalog` and make them suitable for Bioschemas purposes by making certain relations mandatory, controlling their cardinality, etc.  However, [`BioChemEntity`](http://bioschemas.org/types/BioChemEntity/specification/) and [`DataRecord`](http://bioschemas.org/types/DataRecord/specification/) are new types; while the former is designed specifically for the life sciences, the latter is generic enough to be broadly adopted (there is also `LabProtocol` but I'm not so familiar with that so we won't further discuss it here).  `BioChemEntity` aims to describe biological, chemical and biochemical entities, while `DataRecord` makes it easier to associate BioChemEntities to data records probably grouped together in a `Dataset` or `DataCatalog`.
 
-The common relations on `BioChemEntity` and `DataRecord` are generic (*contains*, *isContainedIn*, *isBasisFor*) etc.  (1) How do we specify that a particular `BioChemEntity` is a protein, or that a particular `DataRecord` is for a sample?  Furthermore, (2) how do we then give a protein `BioChemEntity` protein-specific relations such as amino acid sequence, or a sample `DataRecord` diagnoses available?
+The common relations on `BioChemEntity` and `DataRecord` are generic (*contains*, *isContainedIn*, *isBasisFor*) etc. The questions then are (1) How do we specify that a particular `BioChemEntity` is a protein, or that a particular `DataRecord` is for a sample?  (2) how do we then give a protein `BioChemEntity` protein-specific relations such as amino acid sequence, or a sample `DataRecord` diagnoses available?
 
 # Specifying the type of a `BioChemEntity` or `DataRecord`
 
@@ -31,9 +33,9 @@ For the first question, in Bioschemas we offer profiles for `BioChemEntity`, i.e
 }
 ```
 
-In this case, `http://purl.obolibrary.org/obo/PR_000000001` is the official type for entities under the Protein profile while `http://semanticscience.org/resource/SIO_010043` is a Semanticscience Integrated Ontology (SIO) term for protein.  See [here](https://github.com/BioSchemas/specifications/blob/master/Protein/examples/ProteinEntity-with-context_jsonld.json) for a more extensive protein example.
+In this case, `http://purl.obolibrary.org/obo/PR_000000001` is the official type for entities under the Protein profile while `http://semanticscience.org/resource/SIO_010043` is an additional Semanticscience Integrated Ontology (SIO) term for protein which a provider already using this may want to attach.  See [here](https://github.com/BioSchemas/specifications/blob/master/Protein/examples/ProteinEntity-with-context_jsonld.json) for a more extensive protein example.
 
-For a `DataRecord`, so far we do not have any profiles. DataRecords are linked to BioChemEntities via `Thing.mainEntity`; therefore it is possible to know the, let's say, underlined type by navigating to their corresponding BioChemEntity. Something like
+`DataRecord` does not have any profiles at this time. However, you can find out the type of the underlying entity denoted by that DataRecord through the `Thing.mainEntity`. Such a `DataRecord` would look something like:
 
 ```
 {
@@ -52,7 +54,7 @@ There are mechanisms for linking `DataRecords` to `BioChemEntities` rather than 
 
 # Specifying relations for a customized type (profile) of `BioChemEntity` or `DataRecord`
 
-So once we know the customized type (profile) for a `BioChemEntity` or `DataRecord`, how do we give it protein or sample specific relations (for example)?  Whilst there has been [extensive](https://lists.w3.org/Archives/Public/public-bioschemas/2017Nov/0076.html) [discussion](https://lists.w3.org/Archives/Public/public-bioschemas/2017Nov/0001.html) on this question, I (justinccdev) don't believe it has yet been fully resolved.  The 2 main alternatives are
+So once we know the customized type (profile) for a `BioChemEntity` or `DataRecord`, how do we give it relations specific to that profile (e.g. protein or sample specific relations)?  Whilst there has been [extensive](https://lists.w3.org/Archives/Public/public-bioschemas/2017Nov/0076.html) [discussion](https://lists.w3.org/Archives/Public/public-bioschemas/2017Nov/0001.html) on this question, I (justinccdev) don't believe it has yet been fully resolved.  The 2 main alternatives are
 
 ## 1. Use the `BioChemEntity.additionalProperty` and `DataRecord.additionalProperty` mechanisms
 
@@ -160,3 +162,7 @@ Arguably, it may not even be that important to get the absolutely best structure
 * [The original discussion on additionalProperty and direct relations by Alasdair and others](https://lists.w3.org/Archives/Public/public-bioschemas/2017Nov/0001.html)
 * [A recent discussion on how to specify profile specific relations for samples](https://lists.w3.org/Archives/Public/public-bioschemas/2018Mar/0028.html)
 * [Schema.org: Evolution of Structured Data on the Web](https://queue.acm.org/detail.cfm?id=2857276) - good background reading for the philosophical approach of schema.org
+* [General Bioschemas specifications page](http://bioschemas.org/specifications/)
+* [The BioSchemas `BioChemEntity` specification](http://bioschemas.org/types/BioChemEntity/specification/)
+* [The BioSchemas `DataRecord` specification](http://bioschemas.org/types/DataRecord/specification/)
+* [The BioSchemas `Protein` profile](http://bioschemas.org/specifications/Protein/specification/)
