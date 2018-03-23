@@ -33,7 +33,7 @@ For the first question, in Bioschemas we offer profiles for `BioChemEntity`, i.e
 }
 ```
 
-In this case, `http://purl.obolibrary.org/obo/PR_000000001` is the official type for entities under the Protein profile while `http://semanticscience.org/resource/SIO_010043` is an additional Semanticscience Integrated Ontology (SIO) term for protein which a provider already using this may want to attach.  See [here](https://github.com/BioSchemas/specifications/blob/master/Protein/examples/ProteinEntity-with-context_jsonld.json) for a more extensive protein example.
+In this case, `http://purl.obolibrary.org/obo/PR_000000001` is the official type for entities under the Protein profile while `http://semanticscience.org/resource/SIO_010043` is an additional Semanticscience Integrated Ontology (SIO) term for protein.  This latter `additionalType` can be used by a provider to link an ontology they are already using.  In the current specification draft it is recommended but will shortly become optional instead.  See [here](https://github.com/BioSchemas/specifications/blob/master/Protein/examples/ProteinEntity-with-context_jsonld.json) for a more extensive protein example.
 
 `DataRecord` does not have any profiles at this time. However, you can find out the type of the underlying entity denoted by that DataRecord through the `Thing.mainEntity`. Such a `DataRecord` would look something like:
 
