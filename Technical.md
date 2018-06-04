@@ -1,6 +1,6 @@
 # Introduction
 
-This is a master page for information on all the technical aspects of publishing and consuming Bioschemas markup.  This will grow over time.  Please feel free to edit or contact anybody in the [Bioschemas technical group](http://bioschemas.org/technical/) for more information or help.
+This is a master page for information on all the technical aspects of publishing and consuming Bioschemas markup.  This will grow over time.  Please feel free to edit or contact anybody in the [Bioschemas technical group](http://bioschemas.org/groups/Technical/) for more information or help.
 
 # Topics
 ## Format
