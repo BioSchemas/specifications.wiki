@@ -3,6 +3,9 @@
 This is a master page for information on all the technical aspects of publishing and consuming Bioschemas markup.  This will grow over time.  Please feel free to edit or contact anybody in the [Bioschemas technical group](http://bioschemas.org/technical/) for more information or help.
 
 # Topics
+## Format
+Bioschemas strongly recommends using [JSON-LD](https://json-ld.org/) to publish markup, as also [recommended by Google](https://developers.google.com/search/docs/guides/intro-structured-data#structured-data-format).  [schema.org also allows RDFa and Microdata](http://schema.org/docs/faq.html#14), but standardizing on JSON-LD allows Bioschemas example markup to be simpler and more consistent.  JSON-LD also separates its markup from the page HTML, which may be better for scientific sites publishing large volumes of markup that may change relatively infrequently compared to the human-readable webpage.
+
 ## Publishing Bioschemas markup
 Publishing markup is no good if consuming applications cannot find it or parse it efficiently.  Here are some general recommendations and pointers.
 
