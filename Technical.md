@@ -12,11 +12,14 @@ Publishing markup is no good if consuming applications cannot find it or parse i
 ### Make Bioschemas markup reachable from the site's sitemap.xml
 In principle, you should be able to publish Bioschemas markup in any of your webpages, much like any schema.org markup.  This will always be true for general search engines such as Bing and Google, as and when they process Bioschemas markup.  However, so that markup can be found by life sciences specific search engines and other applications, we strongly recommend that all markup can be reached by crawling the website's `sitemap.xml`.
 
-### You can aggregate Bioschemas markup and put it on any page.
-There is no need to publish Bioschemas markup for a particular object (DataSet, Event, BioChemEntity, etc.) on the same page used by humans for that entity.  In fact, markup can live anywhere on your site and markup for many objects can be aggregate on the same page.  So one strategy for making your markup findable is to publish it on only a few webpages and make those reachable via your site's sitemap.xml, as detailed above.
-
 ### Don't publish Bioschemas markup dynamically
 We strongly recommend that you publish Bioschemas markup on statically rendered webpages, not using dynamic means such as Javascript.  This is so that applications can find your markup without having to render the entire webpage in a headless browser - an expensive operation for which life sciences projects do not have the resources.
+
+# Questions
+## Does Bioschemas markup need to be published on the same page as the human readable content?
+In principle, since JSON-LD separates semantic markup from the human readable HTML, it can be tempting to make the publishing process simpler by aggregating markup for many different entities and publishing it on pages separate from their human-readable representations.  This may reduce the effort of publishing and the efficiency by which crawlers can find that markup, particularly if it referenced from the `sitemap.xml`.
+
+However, [Google states in their guidelines that their must be human readable content for that markup on the same page](https://developers.google.com/search/docs/guides/prototype#common-sd-errors), in order to give the best possible general search experience.  This requirement, which stems from the need to avoid misleading the user, may apply more to general Internet sites that can look to game the search system, rather than scientific data sites that are looking to provide useful data.  Nonetheless, in order to make content discoverable by Google and similar search engines, we recommend that the markup always be on the same page as the associated human-readable content.
 
 # Links
 [[Adding profile specific relations to BioChemEntity and DataRecord]]
