@@ -91,7 +91,7 @@ Possible cons:
 * Information ends up being repeated (e.g. category code name)
 * Adding information in other languages (e.g. translations of category code name) inflates file sizes.
 
-## 2. Add additonal relations directly
+## 2. Add additional relations directly
 One can also add relations from arbitrary schema directly, either inline or through a mechanism such as [an additional JSON-LD context](https://www.w3.org/TR/json-ld/#advanced-context-usage). For instance, an extreme example of the above would define a `SamplesDataRecord` type to act as a 'profile' of `DataRecord` and specific a diagnosisAvailable relation.  The embedded JSON-LD may become
 
 ```
