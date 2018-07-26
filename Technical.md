@@ -10,7 +10,9 @@ Bioschemas strongly recommends using [JSON-LD](https://json-ld.org/) to publish 
 Publishing markup is no good if consuming applications cannot find it or parse it efficiently.  Here are some general recommendations and pointers.
 
 ### Make Bioschemas markup reachable from the site's sitemap.xml
-In principle, you should be able to publish Bioschemas markup in any of your webpages, much like any schema.org markup.  This will always be true for general search engines such as Bing and Google, as and when they process Bioschemas markup.  However, so that markup can be found by life sciences specific search engines and other applications, we strongly recommend that all markup can be reached by crawling the website's `sitemap.xml`.
+In principle, you should be able to publish Bioschemas markup in any of your webpages, much like any schema.org markup.  This will always be true for general search engines such as Bing and Google, as and when they process Bioschemas markup.  However, so that markup can be found by life sciences specific search engines and other applications, we recommend that all markup can be reached by crawling the website's `sitemap.xml`.
+
+If this isn't possible, then Bioschemas markup should be discoverable through link following.  This may reduce the number of consumers, since only those that implement link crawling will find it.
 
 ### If possible, don't publish Bioschemas markup dynamically
 If possible, it's best to publish Bioschemas markup on statically rendered pages.  This will make it available to the widest range of consumers.  However, we understand that in various web frameworks and architecture this isn't realistically possible and markup needs to be added dynamically through Javascript.  However, please be aware that this will make it available only to crawlers that implement headless rendering of pages before they scrape the schemas data.
