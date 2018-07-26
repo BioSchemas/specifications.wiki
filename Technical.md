@@ -16,7 +16,7 @@ If this isn't possible, then Bioschemas markup should at least be discoverable t
 If markup isn't available through the sitemap.xml or link following, then its use will be restricted to applications that know to specifically crawl marked up page URLs (e.g. it won't be available for general life sciences search engines).
 
 ### Don't publish Bioschemas markup dynamically (i.e. through delayed fetch via Javascript), if possible.
-If possible, it's best to publish Bioschemas markup on statically rendered pages.  This will make it available to the widest range of consumers.  However, we understand that in various web frameworks and architecture this isn't realistically possible and markup needs to be added dynamically through Javascript.  However, please be aware that this will make it available only to crawlers that implement headless rendering of pages before they scrape the schemas data.
+If possible, it's best to publish Bioschemas markup on statically rendered pages.  This will make it available to the widest range of consumers.  However, we understand that in various web frameworks and architecture this isn't realistically possible and markup needs to be added dynamically through Javascript.  Please be aware that this will make it available only to crawlers that implement headless rendering of pages before they scrape the schemas data.
 
 # Questions
 ## Does Bioschemas markup need to be published on the same page as the human readable content?
