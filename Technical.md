@@ -12,8 +12,8 @@ Publishing markup is no good if consuming applications cannot find it or parse i
 ### Make Bioschemas markup reachable from the site's sitemap.xml
 In principle, you should be able to publish Bioschemas markup in any of your webpages, much like any schema.org markup.  This will always be true for general search engines such as Bing and Google, as and when they process Bioschemas markup.  However, so that markup can be found by life sciences specific search engines and other applications, we strongly recommend that all markup can be reached by crawling the website's `sitemap.xml`.
 
-### Don't publish Bioschemas markup dynamically
-We strongly recommend that you publish Bioschemas markup on statically rendered webpages, not using dynamic means such as Javascript.  This is so that applications can find your markup without having to render the entire webpage in a headless browser - an expensive operation for which life sciences projects do not have the resources.
+### If possible, don't publish Bioschemas markup dynamically
+If possible, it's best to publish Bioschemas markup on statically rendered pages.  This will make it available to the widest range of consumers.  However, we understand that in various web frameworks and architecture this isn't realistically possible and markup needs to be added dynamically through Javascript.  However, please be aware that this will make it available only to crawlers that implement headless rendering of pages before they scrape the schemas data.
 
 # Questions
 ## Does Bioschemas markup need to be published on the same page as the human readable content?
