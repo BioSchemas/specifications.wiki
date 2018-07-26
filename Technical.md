@@ -13,7 +13,7 @@ In principle, you should be able to publish Bioschemas markup in any of your web
 
 If this isn't possible, then Bioschemas markup should be discoverable through link following.  This may reduce the number of consumers, since only those that implement link crawling will find it.
 
-### If possible, don't publish Bioschemas markup dynamically
+### Don't publish Bioschemas markup dynamically (i.e. through delayed fetch via Javascript), if possible.
 If possible, it's best to publish Bioschemas markup on statically rendered pages.  This will make it available to the widest range of consumers.  However, we understand that in various web frameworks and architecture this isn't realistically possible and markup needs to be added dynamically through Javascript.  However, please be aware that this will make it available only to crawlers that implement headless rendering of pages before they scrape the schemas data.
 
 # Questions
