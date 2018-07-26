@@ -8,10 +8,12 @@ Bioschemas strongly recommends using [JSON-LD](https://json-ld.org/) to publish 
 
 ## Publishing Bioschemas markup
 
-### Make Bioschemas markup reachable from the site's sitemap.xml
-In principle, you should be able to publish Bioschemas markup in any of your webpages, much like any schema.org markup.  This will always be true for general search engines such as Bing and Google, as and when they process Bioschemas markup.  However, so that markup can be found by life sciences specific search engines and other applications, we recommend that all markup can be reached by crawling the website's `sitemap.xml`.
+### Make Bioschemas markup reachable
+In principle, you should be able to publish Bioschemas markup in any of your webpages, much like any schema.org markup.  This will always be true for general search engines such as Bing and Google, as and when they process Bioschemas markup.  However, so that markup can be found by life sciences specific search engines and other applications, we recommend that if possible, all markup can be reached by crawling the website's `sitemap.xml`.
 
-If this isn't possible, then Bioschemas markup should be discoverable through link following.  This may reduce the number of consumers, since only those that implement link crawling will find it.
+If this isn't possible, then Bioschemas markup should at least be discoverable through link following.  This may reduce the number of consumers, since only those that implement link crawling will find it.
+
+If markup isn't available through the sitemap.xml or link following, then its use will be restricted to applications that know to specifically crawl marked up page URLs (e.g. it won't be available for general life sciences search engines).
 
 ### Don't publish Bioschemas markup dynamically (i.e. through delayed fetch via Javascript), if possible.
 If possible, it's best to publish Bioschemas markup on statically rendered pages.  This will make it available to the widest range of consumers.  However, we understand that in various web frameworks and architecture this isn't realistically possible and markup needs to be added dynamically through Javascript.  However, please be aware that this will make it available only to crawlers that implement headless rendering of pages before they scrape the schemas data.
