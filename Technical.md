@@ -33,6 +33,8 @@ However, [Google states in their guidelines that their must be human readable co
 
 # Bioschemas interoperability
 
+## Compact Identifiers
+
 During the BioHackathon 2018 Paris it was explored if Compact Identifiers can be used as value for the
 `identifier` property. This property has as valid value types Text and URL, and we looked into the question
 if Compact Identifiers are valid URLs. This seems to be the case:
