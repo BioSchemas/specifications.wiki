@@ -31,6 +31,18 @@ However, [Google states in their guidelines that their must be human readable co
 # Links
 [[Adding profile specific relations to BioChemEntity and DataRecord]]
 
+# Bioschemas interoperability
+
+During the BioHackathon 2018 Paris it was explored if Compact Identifiers can be used as value for the
+`identifier` property. This property has as valid value types Text and URL, and we looked into the question
+if Compact Identifiers are valid URLs. This seems to be the case:
+
+1. Compact Identifiers are CURIEs (see [this paper](https://www.nature.com/articles/sdata201829))
+2. CURIEs are URIs (see [this specification](https://www.w3.org/TR/2010/NOTE-curie-20101216/))
+3. The type URLs includes URIs (see [this page](https://schema.org/identifier))
+
+As a result, Bioschemas is interoperable with Compact Identifiers.
+
 # Future ideas
 * The Bioschemas common crawl - how to access a common crawl for applications that need a large amount of collected Bioschemas markup but don't want to operate their own crawling facilities. Either this is collected by commoncrawl.org or published by a search engine gathering this information anyway, such as [Buzzbang](http://buzzbang.science).
 
