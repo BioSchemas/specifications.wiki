@@ -9,6 +9,7 @@ The purpose of this page is to document the process for developing that extensio
   - [gcloud command line tools](https://cloud.google.com/sdk/gcloud/)
 - [Deployment on gcloud](http://sdo-bioschemas-227516.appspot.com/)  
   - For write access request permission from Alasdair or Leyla
+  - bio extension available at http://bio.sdo-bioschemas-227516.appspot.com/
 
 ## Setting up your development environment
 
