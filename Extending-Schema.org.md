@@ -25,3 +25,5 @@ The purpose of this page is to document the process for developing that extensio
 `gcloud app browse --project=sdo-bioschemas-227516`
 - Follow logs  
 `gcloud app logs tail -s default`
+
+Note that gcloud only permits 15 versions of the app to be deployed. Old versions should be regularly removed. This can be done through the [online dashboard](https://console.cloud.google.com/appengine/versions?project=sdo-bioschemas-227516&serviceId=default&versionssize=50).
