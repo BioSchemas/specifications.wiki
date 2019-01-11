@@ -23,3 +23,5 @@ The purpose of this page is to document the process for developing that extensio
 `gcloud app deploy app.yaml  --project sdo-bioschemas-227516`
 - View deployment  
 `gcloud app browse --project=sdo-bioschemas-227516`
+- Follow logs  
+`gcloud app logs tail -s default`
