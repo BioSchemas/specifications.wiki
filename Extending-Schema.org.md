@@ -6,5 +6,20 @@ The purpose of this page is to document the process for developing that extensio
 
 - [Blog](https://dataliberate.com/2016/02/10/evolving-schema-org-in-practice-pt1-the-bits-and-pieces/) with overview of process
 - [gcloud documentation](https://cloud.google.com/sdk/docs/)
+  - [gcloud command line tools](https://cloud.google.com/sdk/gcloud/)
 - [Deployment](http://sdo-bioschemas-227516.appspot.com/)  
-*note that currently the proposed extension is deployed under the [auto extension](http://auto.sdo-bioschemas-227516.appspot.com/)*
+  - *note that currently the proposed extension is deployed under the [auto extension](http://auto.sdo-bioschemas-227516.appspot.com/)*
+  - For access request permission from Alasdair or Leyla
+
+## Setting up your development environment
+
+- Install [gcloud](https://cloud.google.com/sdk/docs/): note that we are currently working with python 2.7
+- Checkout [schemaorg](https://github.com/BioSchemas/schemaorg) repository: note do not work on master as this repository is synchronised with the main schema.org repository
+- Change to your newly checked out repository
+
+## Regularly used gcloud commands
+
+- Deploy code to app engine  
+`gcloud app deploy app.yaml  --project sdo-bioschemas-227516`
+- View deployment  
+`gcloud app browse --project=sdo-bioschemas-227516`
