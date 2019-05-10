@@ -17,6 +17,13 @@ The purpose of this page is to document the process for developing that extensio
 - Checkout [schemaorg](https://github.com/BioSchemas/schemaorg) repository: note do not work on master as this repository is synchronised with the main schema.org repository
 - Change to your newly checked out repository
 
+## Developing locally
+
+- Setup your cloud SDK to use python 2.7
+`export CLOUDSDK_PYTHON=python2.7`
+- Run the cloud app, execute the following command from directory that contains the schemaorg directory
+`dev_appserver.py schemaorg`
+
 ## Regularly used gcloud commands
 
 - Deploy code to app engine  
