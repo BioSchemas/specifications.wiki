@@ -24,6 +24,11 @@ The purpose of this page is to document the process for developing that extensio
 - Run the cloud app, execute the following command from directory that contains the schemaorg directory
 `dev_appserver.py schemaorg`
 
+By default, the app will be available from http://bio.localhost:8080/
+
+Note that if you are working in the bio extension, then you will need to disable the host checking flag. Use the following form of the command.
+`dev_appserver.py schemaorg --enable_host_checking 0`
+
 ## Regularly used gcloud commands
 
 - Deploy code to app engine  
