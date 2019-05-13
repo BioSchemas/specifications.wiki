@@ -22,6 +22,7 @@ The development files are located in `data/ext/bio`.
 As of May 2019, all files within the bio directory need to be explicitly added to the configuration file in order for them to appear in the bio extension. The two configuration files are
 - sdoconfig.json
 - sdoconfigTermsData.json
+
 It is `sdoconfigTermsData.json` that you need to edit to make new files accessible in the web application.
 
 ## Setting up your development environment
