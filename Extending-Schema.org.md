@@ -11,6 +11,19 @@ The purpose of this page is to document the process for developing that extensio
   - For write access request permission from Alasdair or Leyla
   - bio extension available at http://bio.sdo-bioschemas-227516.appspot.com/
 
+## Code
+
+The Bioschemas copy of the schema.org repository can be found in the [schemaorg](https://github.com/BioSchemas/schemaorg/) repository on GitHub. This is a fork of the main schema.org repository and must be regularly synchronised with the `upstream/master`.
+
+Development work is taking place on the `BioChemEntity` branch. The guidance from schema.org has been not to work directly on the `master` branch, even on the forked repository.
+
+The development files are located in `data/ext/bio`.
+
+As of May 2019, all files within the bio directory need to be explicitly added to the configuration file in order for them to appear in the bio extension. The two configuration files are
+- sdoconfig.json
+- sdoconfigTermsData.json
+It is `sdoconfigTermsData.json` that you need to edit to make new files accessible in the web application.
+
 ## Setting up your development environment
 
 - Install [gcloud](https://cloud.google.com/sdk/docs/): note that we are currently working with python 2.7
