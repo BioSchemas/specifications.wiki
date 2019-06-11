@@ -10,6 +10,14 @@ This is a master page for information on all the technical aspects of publishing
 ## Format
 Bioschemas strongly recommends using [JSON-LD](https://json-ld.org/) to publish markup, as also [recommended by Google](https://developers.google.com/search/docs/guides/intro-structured-data#structured-data-format).  [schema.org also allows RDFa and Microdata](http://schema.org/docs/faq.html#14), but standardizing on JSON-LD allows Bioschemas example markup to be simpler and more consistent.  JSON-LD also separates its markup from the page HTML, which may be better for scientific sites publishing large volumes of markup that may change relatively infrequently compared to the human-readable webpage.
 
+## "@id" & "@context"
+Bioschemas recommends using "@id" to assign the node a URL. This is best practise for Linked Data and it prevents the creation of [blank nodes](https://en.wikipedia.org/wiki/Blank_node).
+
+The equivalent of "@id" in Microdata is the *itemid* attribute, and the equivalent in RDFa Lite is the *resource* attribute.
+
+"@context" is routinely ignored by crawlers who simply replace it with the default "@context":"https://schema.org". Best practise is to use the default version in all markup.
+
+
 ## Publishing Bioschemas markup
 
 ### Make Bioschemas markup reachable
