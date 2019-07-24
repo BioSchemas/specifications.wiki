@@ -2,6 +2,8 @@ Bioschemas intends to have a hosted extension of Schema.org.
 
 The purpose of this page is to document the process for developing that extension.
 
+Once a new type has stablised, it should be copied to the Bioschemas website using these [instructions](Copying-Schema.org-Type-Proposals-to-the-Bioschemas-Website).
+
 ## Resources
 
 - [Blog](https://dataliberate.com/2016/02/10/evolving-schema-org-in-practice-pt1-the-bits-and-pieces/) with overview of process
