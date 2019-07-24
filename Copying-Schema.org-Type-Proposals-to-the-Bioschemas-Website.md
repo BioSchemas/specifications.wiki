@@ -1,5 +1,7 @@
 Currently the process for getting a type/property definition from the (Bioschemas)Schema.org development [site](http://bio.sdo-bioschemas-227516.appspot.com) to the Bioschemas [website](https://bioschemas.org/types/drafts) is a manual process. The styling on the Bioschemas website has been modified to use the same CSS Class definitions as are found in the Schema.org HTML table. The steps below ensure that the links within the page work correctly once deployed on the Bioschemas site.
 
+Details of how to develop a type on the (Bioschemas)Schema.org development site can be found [here](Extending-Schema.org)
+
 ## Steps to Follow
 
 1. Copy type definition text into the YAML `description` property at top of the file
