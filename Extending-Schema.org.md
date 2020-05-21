@@ -15,7 +15,7 @@ Once a new type has stablised, it should be copied to the Bioschemas website usi
 
 ## Code
 
-The Bioschemas copy of the schema.org repository can be found in the [schemaorg](https://github.com/BioSchemas/schemaorg/) repository on GitHub. This is a fork of the main schema.org repository and must be regularly synchronised with the `upstream/master`.
+The Bioschemas copy of the schema.org repository can be found in the [schemaorg](https://github.com/BioSchemas/schemaorg/) repository on GitHub. This is a fork of the main schema.org repository and must be regularly [synchronised](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) with the `upstream/master`.
 
 Development work is taking place on the `BioChemEntity` branch. The guidance from schema.org has been not to work directly on the `master` branch, even on the forked repository.
 
