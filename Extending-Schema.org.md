@@ -6,6 +6,16 @@ Once a new type has stablised, it should be copied to the Bioschemas website usi
 
 ## Resources
 
+- [README](https://github.com/schemaorg/schemaorg/blob/master/SOFTWARE_README.md) for the software that powers the schema.org site – note that the schema.org software was extensively updated in late 2019
+- [gcloud documentation](https://cloud.google.com/sdk/docs/)
+  - [gcloud command line tools](https://cloud.google.com/sdk/gcloud/)
+
+**Note:** Need to update the instructions here to work with the new Schema.org software infrastructure
+
+# Old Infrastructure
+
+## Resources
+
 - [Blog](https://dataliberate.com/2016/02/10/evolving-schema-org-in-practice-pt1-the-bits-and-pieces/) with overview of process
 - [gcloud documentation](https://cloud.google.com/sdk/docs/)
   - [gcloud command line tools](https://cloud.google.com/sdk/gcloud/)
