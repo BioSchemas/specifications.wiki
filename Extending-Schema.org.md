@@ -1,3 +1,8 @@
+
+# New Schema.org Infrastructure
+
+_These instructions are still a work in progress, please edit and update these as required._
+
 Bioschemas intends to have a hosted extension of Schema.org. 
 
 The purpose of this page is to document the process for developing that extension.
@@ -10,9 +15,37 @@ Once a new type has stablised, it should be copied to the Bioschemas website usi
 - [gcloud documentation](https://cloud.google.com/sdk/docs/)
   - [gcloud command line tools](https://cloud.google.com/sdk/gcloud/)
 
-**Note:** Need to update the instructions here to work with the new Schema.org software infrastructure
+## Code
+
+The Bioschemas copy of the schema.org repository can be found in the [schemaorg](https://github.com/BioSchemas/schemaorg/) repository on GitHub. This is a fork of the main schema.org repository and must be regularly [synchronised](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) with the `upstream/master`.
+
+Development work is taking place on the `BioChemEntity` branch. The guidance from schema.org has been not to work directly on the `master` branch, even on the forked repository.
+
+The development files are located in `data/ext/bio`.
+
+## Setting up your development environment
+
+- Install [gcloud](https://cloud.google.com/sdk/docs/): note that we are currently working with python 2.7
+  - Ensure that `python2` is defined and runs a version of Python 2.x. The following can be used to add a symbolic link on linux and MacOS  
+    ```bash
+    ln -s /usr/bin/python2.7 /usr/local/bin/python2
+    ```
+- Checkout the Bioschemas fork of the [schemaorg](https://github.com/BioSchemas/schemaorg) repository: note do not work on the `main` branch as this repository is synchronised with the main schema.org repository
+- Change to your newly checked out repository
+
+To run the schema.org infrastructure, run the command `runpythonapp.sh`. Accept the default options to run it locally `L` and to not build the static site `N`.
+
+By default, the app will be available from http://localhost:8080/ with the Bioschemas extension at http://bio.localhost:8080/.
+
+Note that the Schema.org navigation bar and examples require a working Internet connection to render correctly, i.e. they will not work if you are offline.
 
 # Old Infrastructure
+
+Bioschemas intends to have a hosted extension of Schema.org. 
+
+The purpose of this page is to document the process for developing that extension.
+
+Once a new type has stablised, it should be copied to the Bioschemas website using these [instructions](Copying-Schema.org-Type-Proposals-to-the-Bioschemas-Website).
 
 ## Resources
 
